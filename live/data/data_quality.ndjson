@@ -2350,3 +2350,9 @@
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-11-28T14:34:21Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-11-28T14:34:21Z"}
 {"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-11-28T14:34:21Z"}
+{"kind":"impossible_transition","detail":"00-0040466: IR -> ACTIVE","player_id":"00-0040466","source":"espn","system_received_at":"2026-11-28T21:54:42Z"}
+{"kind":"impossible_transition","detail":"00-0035829: IR -> ACTIVE","player_id":"00-0035829","source":"espn","system_received_at":"2026-11-28T21:54:42Z"}
+{"kind":"impossible_transition","detail":"00-0039886: IR -> ACTIVE","player_id":"00-0039886","source":"espn","system_received_at":"2026-11-28T21:54:42Z"}
+{"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-11-28T21:54:42Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-11-28T21:54:42Z"}
+{"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-11-28T21:54:42Z"}
