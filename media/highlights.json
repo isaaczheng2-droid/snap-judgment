@@ -2,18 +2,18 @@
  "items": [
   {
    "type": "youtube",
-   "id": "TtKlFfVpsJI",
-   "title": "SUNDAY SCARIES | Hype | Atlanta Falcons",
-   "source": "Falcons",
-   "seconds": 45,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
    "id": "1CrWWMo7qlY",
    "title": "Buffalo Bills vs Minnesota Vikings OFFICIAL Hype Video! | NFL Week 9 Monday Night Football Trailer",
    "source": "Bills",
    "seconds": 84,
+   "uploaded": "2026-11"
+  },
+  {
+   "type": "youtube",
+   "id": "nmwiyWTy6uA",
+   "title": "Bears-Lions Thanksgiving Day hype trailer | Bears Buzz | Chicago Bears",
+   "source": "Bears",
+   "seconds": 138,
    "uploaded": "2026-11"
   },
   {
@@ -26,14 +26,6 @@
   },
   {
    "type": "youtube",
-   "id": "bBOMaQb913Q",
-   "title": "#INDvsJAX Rivalries Hype Video | Jacksonville Jaguars",
-   "source": "Jaguars",
-   "seconds": 81,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
    "id": "ZWwcENl5fGA",
    "title": "Rams vs. Packers: Hungry for More | Game Trailer",
    "source": "Rams",
@@ -42,10 +34,34 @@
   },
   {
    "type": "youtube",
+   "id": "TtKlFfVpsJI",
+   "title": "SUNDAY SCARIES | Hype | Atlanta Falcons",
+   "source": "Falcons",
+   "seconds": 45,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "K5xNiaX4ZCA",
+   "title": "Week 4 Trailer: Ravens vs. Titans at The Bank | Baltimore Ravens",
+   "source": "Ravens",
+   "seconds": 100,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
    "id": "AKP-ez2k1jI",
    "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
    "source": "Colts",
    "seconds": 54,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "bBOMaQb913Q",
+   "title": "#INDvsJAX Rivalries Hype Video | Jacksonville Jaguars",
+   "source": "Jaguars",
+   "seconds": 81,
    "uploaded": "2026-10"
   },
   {
@@ -110,6 +126,14 @@
    "title": "Still About Us. #CLEvsJAX Hype Video | Jacksonville Jaguars",
    "source": "Jaguars",
    "seconds": 67,
+   "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
+   "id": "s1gZBVxrrvc",
+   "title": "2026 Chiefs Season Hype Video",
+   "source": "Chiefs",
+   "seconds": 75,
    "uploaded": "2026-09"
   },
   {
@@ -190,23 +214,15 @@
    "title": "Sound the Drum | Panthers Wild Card Trailer ft. Stephen Curry",
    "source": "Panthers",
    "seconds": 99,
-   "uploaded": "2026-01"
+   "uploaded": "2026-02"
   },
   {
    "type": "youtube",
-   "id": "-RXstH6NjhA",
-   "title": "The Broncos’ 2025 AFC Championship Game hype video narrated by Peyton Manning | Climb Higher",
+   "id": "oIAg7QvdIjs",
+   "title": "Climb Higher: The Broncos’ 2025 playoff hype video narrated by Aqib Talib",
    "source": "Broncos",
-   "seconds": 74,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
-   "id": "DTFSRbNPLvM",
-   "title": "QB Bo Nix narrates Broncos' #NEvsDEN hype video | Climb Higher",
-   "source": "Broncos",
-   "seconds": 96,
-   "uploaded": "2026-01"
+   "seconds": 65,
+   "uploaded": "2026-02"
   },
   {
    "type": "youtube",
@@ -214,7 +230,15 @@
    "title": "Playoff trailer | Packers 2025 postseason",
    "source": "Packers",
    "seconds": 58,
-   "uploaded": "2026-01"
+   "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
+   "id": "e4dGduoC8PQ",
+   "title": "Best Cinematic Shots of the 2025 Season | Miami Dolphins",
+   "source": "Dolphins",
+   "seconds": 160,
+   "uploaded": "2026-02"
   },
   {
    "type": "youtube",
@@ -222,7 +246,15 @@
    "title": "PATRIOTS 2025 PLAYOFF HYPE 🔥 | WE ALL WE GOT WE ALL WE NEED",
    "source": "Patriots",
    "seconds": 49,
-   "uploaded": "2026-01"
+   "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
+   "id": "l0xd523i4qQ",
+   "title": "The Climb Continues: The Denver Broncos’ 2024 playoff hype video",
+   "source": "Broncos",
+   "seconds": 64,
+   "uploaded": "2025-11"
   },
   {
    "type": "youtube",
@@ -282,14 +314,6 @@
   },
   {
    "type": "youtube",
-   "id": "HsI7T2avUOk",
-   "title": "Kansas City Chiefs: 'History to Make' | 2024 SEASON HYPE VIDEO",
-   "source": "Chiefs",
-   "seconds": 94,
-   "uploaded": "2024-11"
-  },
-  {
-   "type": "youtube",
    "id": "6xsKy9xsx8U",
    "title": "Vikings Aura | Hype Video",
    "source": "Vikings",
@@ -330,14 +354,6 @@
   },
   {
    "type": "youtube",
-   "id": "jfVypnms8Lo",
-   "title": "WEEK 17 HYPE TAPE | DOLPHINS AT PATRIOTS",
-   "source": "Dolphins",
-   "seconds": 71,
-   "uploaded": "2023-11"
-  },
-  {
-   "type": "youtube",
    "id": "IMAGtvbMMPE",
    "title": "Minnesota Vikings 2022 Winter Whiteout Hype Video",
    "source": "Vikings",
@@ -346,11 +362,11 @@
   },
   {
    "type": "youtube",
-   "id": "yKhnC1fyFRc",
-   "title": "Chicago Bears 2022 Official Season Hype Video",
-   "source": "Bears",
-   "seconds": 66,
-   "uploaded": "2022-11"
+   "id": "VOAsR7ATkuI",
+   "title": "Philadelphia Eagles vs Tennessee Titans Hype Video",
+   "source": "Eagles",
+   "seconds": 55,
+   "uploaded": "2023-11"
   },
   {
    "type": "youtube",
@@ -386,6 +402,22 @@
   },
   {
    "type": "youtube",
+   "id": "wbn2OZ3OawE",
+   "title": "Browns vs. Steelers Hype Video (Week 17) | Cleveland Browns",
+   "source": "Browns",
+   "seconds": 42,
+   "uploaded": "2021-11"
+  },
+  {
+   "type": "youtube",
+   "id": "w3EE68SDp9c",
+   "title": "Browns vs. Lions Game Day Hype Video | Cleveland Browns",
+   "source": "Browns",
+   "seconds": 42,
+   "uploaded": "2021-11"
+  },
+  {
+   "type": "youtube",
    "id": "N-z9XYvekIk",
    "title": "Tennessee Titans at Seattle Seahawks | Hype Videos",
    "source": "Titans",
@@ -401,5 +433,5 @@
    "uploaded": "2020-11"
   }
  ],
- "updated": "2026-11-27T19:03:19Z"
+ "updated": "2026-11-28T17:38:15Z"
 }
