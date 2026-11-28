@@ -1,5 +1,5 @@
 {
- "n": 2759,
+ "n": 2778,
  "weeks": [
   2,
   3,
@@ -17,84 +17,84 @@
   2026
  ],
  "all": {
-  "n": 2759,
-  "mae": 6.225,
-  "bias": 1.918,
-  "naive_mae": 6.595,
-  "vs_naive": 0.056,
+  "n": 2778,
+  "mae": 6.223,
+  "bias": 1.936,
+  "naive_mae": 6.59,
+  "vs_naive": 0.0556,
   "vs_naive_ci95_pts": [
-   0.305,
-   0.431
+   0.304,
+   0.427
   ],
-  "coverage_p10_p90": 0.7187,
-  "coverage_n": 2759
+  "coverage_p10_p90": 0.7174,
+  "coverage_n": 2778
  },
  "played_only": {
-  "n": 2096,
-  "mae": 5.57,
-  "bias": -0.099,
-  "naive_mae": 5.752,
-  "vs_naive": 0.0316,
+  "n": 2110,
+  "mae": 5.569,
+  "bias": -0.075,
+  "naive_mae": 5.747,
+  "vs_naive": 0.031,
   "vs_naive_ci95_pts": [
-   0.118,
-   0.252
+   0.121,
+   0.247
   ],
-  "coverage_p10_p90": 0.7963,
-  "coverage_n": 2096
+  "coverage_p10_p90": 0.7948,
+  "coverage_n": 2110
  },
- "did_not_play": 663,
+ "did_not_play": 668,
  "by_position": {
   "QB": {
-   "n": 679,
-   "mae": 7.938,
-   "bias": 4.562,
-   "naive_mae": 8.741,
-   "vs_naive": 0.0919,
+   "n": 684,
+   "mae": 7.945,
+   "bias": 4.576,
+   "naive_mae": 8.746,
+   "vs_naive": 0.0916,
    "vs_naive_ci95_pts": [
-    0.691,
-    0.921
+    0.687,
+    0.93
    ],
-   "coverage_p10_p90": 0.6421,
-   "coverage_n": 679
+   "coverage_p10_p90": 0.6418,
+   "coverage_n": 684
   },
   "RB": {
-   "n": 700,
-   "mae": 5.767,
-   "bias": 1.275,
-   "naive_mae": 6.087,
-   "vs_naive": 0.0525,
+   "n": 704,
+   "mae": 5.769,
+   "bias": 1.293,
+   "naive_mae": 6.083,
+   "vs_naive": 0.0516,
    "vs_naive_ci95_pts": [
-    0.207,
+    0.184,
     0.442
    ],
-   "coverage_p10_p90": 0.7643,
-   "coverage_n": 700
+   "coverage_p10_p90": 0.7628,
+   "coverage_n": 704
   },
   "TE": {
-   "n": 413,
-   "mae": 5.21,
-   "bias": 0.911,
-   "naive_mae": 5.452,
-   "vs_naive": 0.0445,
+   "n": 416,
+   "mae": 5.217,
+   "bias": 0.949,
+   "naive_mae": 5.456,
+   "vs_naive": 0.0439,
    "vs_naive_ci95_pts": [
-    0.086,
-    0.38
+    0.082,
+    0.399
    ],
-   "coverage_p10_p90": 0.7215,
-   "coverage_n": 413
+   "coverage_p10_p90": 0.7163,
+   "coverage_n": 416
   },
   "WR": {
-   "n": 967,
-   "mae": 5.788,
-   "bias": 0.958,
-   "naive_mae": 5.943,
-   "vs_naive": 0.0262,
+   "n": 974,
+   "mae": 5.772,
+   "bias": 0.969,
+   "naive_mae": 5.926,
+   "vs_naive": 0.0259,
    "vs_naive_ci95_pts": [
-    0.064,
-    0.251
+    0.062,
+    0.252
    ],
-   "coverage_p10_p90": 0.7384,
-   "coverage_n": 967
+   "coverage_p10_p90": 0.7382,
+   "coverage_n": 974
   }
  },
  "by_week": {
@@ -229,17 +229,17 @@
    "coverage_n": 227
   },
   "2026-12": {
-   "n": 69,
-   "mae": 7.37,
-   "bias": 1.653,
-   "naive_mae": 8.061,
-   "vs_naive": 0.0857,
+   "n": 88,
+   "mae": 7.062,
+   "bias": 2.282,
+   "naive_mae": 7.581,
+   "vs_naive": 0.0685,
    "vs_naive_ci95_pts": [
-    0.23,
-    1.137
+    0.184,
+    0.884
    ],
-   "coverage_p10_p90": 0.6522,
-   "coverage_n": 69
+   "coverage_p10_p90": 0.625,
+   "coverage_n": 88
   }
  },
  "by_status": {
@@ -261,17 +261,17 @@
    "coverage_n": 47
   },
   "ok": {
-   "n": 2315,
-   "mae": 5.894,
-   "bias": 1.401,
-   "naive_mae": 6.319,
-   "vs_naive": 0.0673,
+   "n": 2333,
+   "mae": 5.893,
+   "bias": 1.425,
+   "naive_mae": 6.314,
+   "vs_naive": 0.0666,
    "vs_naive_ci95_pts": [
-    0.357,
-    0.49
+    0.358,
+    0.48
    ],
-   "coverage_p10_p90": 0.7633,
-   "coverage_n": 2315
+   "coverage_p10_p90": 0.7617,
+   "coverage_n": 2333
   },
   "out": {
    "n": 202,
@@ -300,33 +300,33 @@
    "coverage_n": 105
   },
   "rest": {
-   "n": 84,
-   "mae": 6.875,
-   "bias": -1.479,
-   "naive_mae": 6.832,
+   "n": 85,
+   "mae": 6.877,
+   "bias": -1.379,
+   "naive_mae": 6.834,
    "vs_naive": -0.0063,
    "vs_naive_ci95_pts": [
-    -0.388,
-    0.311
+    -0.364,
+    0.323
    ],
-   "coverage_p10_p90": 0.7857,
-   "coverage_n": 84
+   "coverage_p10_p90": 0.7765,
+   "coverage_n": 85
   }
  },
  "corrections": 2,
  "by_model_version": {
   "v1-f67fc4d5fd6d": {
-   "n": 2759,
-   "mae": 6.225,
-   "bias": 1.918,
-   "naive_mae": 6.595,
-   "vs_naive": 0.056,
+   "n": 2778,
+   "mae": 6.223,
+   "bias": 1.936,
+   "naive_mae": 6.59,
+   "vs_naive": 0.0556,
    "vs_naive_ci95_pts": [
-    0.305,
-    0.431
+    0.304,
+    0.427
    ],
-   "coverage_p10_p90": 0.7187,
-   "coverage_n": 2759
+   "coverage_p10_p90": 0.7174,
+   "coverage_n": 2778
   }
  },
  "questionable_play_rate": {
