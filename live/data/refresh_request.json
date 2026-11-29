@@ -1,0 +1,32 @@
+{
+ "reasons": [
+  "Ed Oliver: ACTIVE \u2192 UNKNOWN (Oblique)",
+  "Trent Brown: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Jalen Carter: ACTIVE \u2192 UNKNOWN (Quadricep)",
+  "Aaron Rodgers: ACTIVE \u2192 UNKNOWN (Not injury related - personal matter)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Baker Mayfield: ACTIVE \u2192 UNKNOWN (Foot)",
+  "Tony Pollard: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Carnell Tate: ACTIVE \u2192 UNKNOWN (Shoulder)"
+ ],
+ "game_ids": [
+  "2026_12_BAL_HOU",
+  "2026_12_CAR_TB",
+  "2026_12_DEN_PIT",
+  "2026_12_KC_BUF",
+  "2026_12_PHI_DAL",
+  "2026_12_SEA_SF",
+  "2026_12_TEN_JAX"
+ ],
+ "event_ids": [
+  "ev_1795922371_7a5222be",
+  "ev_1795922371_a65e0c27",
+  "ev_1795922371_0433fc31",
+  "ev_1795922371_1f59b142",
+  "ev_1795922371_abe8ac9b",
+  "ev_1795922371_4a91b4be",
+  "ev_1795922371_070ddee3",
+  "ev_1795922371_d24ffabe"
+ ],
+ "requested_at": "2026-11-29T03:19:36Z"
+}
