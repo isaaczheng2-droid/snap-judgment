@@ -51865,3 +51865,27 @@
 {"event_id":"ev_1795922373_d4ea2963","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_12_NYG_IND","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":13.8,"new_value":7.6,"detail":"Wind forecast 14 mph \u2192 7.6 mph","source":"openmeteo","occurred_at":"2026-11-29T03:19:33Z","received_at":"2026-11-29T03:19:33Z","processed":false,"prediction_recalculated":false,"field":"max_window_wind","system_received_at":"2026-11-29T03:19:36Z"}
 {"event_id":"ev_1795922373_ace81176","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_12_NYG_IND","player_id":null,"team_id":null,"severity":"HIGH","previous_value":31.8,"new_value":20.8,"detail":"Gusts forecast 32 mph \u2192 21 mph","source":"openmeteo","occurred_at":"2026-11-29T03:19:33Z","received_at":"2026-11-29T03:19:33Z","processed":false,"prediction_recalculated":false,"field":"max_window_gust","system_received_at":"2026-11-29T03:19:36Z"}
 {"event_id":"ev_1795922376_9f5386f7","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_12_LV_CLE","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":19.6,"new_value":13.3,"detail":"Wind forecast 20 mph \u2192 13 mph","source":"openmeteo","occurred_at":"2026-11-29T03:19:36Z","received_at":"2026-11-29T03:19:36Z","processed":false,"prediction_recalculated":false,"field":"max_window_wind","system_received_at":"2026-11-29T03:19:36Z"}
+{"event_id":"ev_1795922371_3b087ca2","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_100edad3","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_3b204f62","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_52fcb4f1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_ffd8da77","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_0433fc31","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_7a5222be","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_5ee7119a","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_1f59b142","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_ff173279","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_a65e0c27","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922373_d4ea2963","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922373_ace81176","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_070ddee3","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_d24ffabe","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_269eec4d","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_91794270","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_b7e8fff8","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_d67068a6","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_a096657a","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_abe8ac9b","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922376_9f5386f7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_4a91b4be","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
+{"event_id":"ev_1795922371_6c913c43","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-11-29T03:27:40Z"}
