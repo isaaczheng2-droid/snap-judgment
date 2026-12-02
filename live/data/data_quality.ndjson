@@ -2418,3 +2418,6 @@
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
 {"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
 {"kind":"team_mismatch","detail":"00-0036741: report says LA, roster says SF","player_id":"00-0036741","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"impossible_transition","detail":"00-0039344: IR -> ACTIVE","player_id":"00-0039344","source":"espn","system_received_at":"2026-12-02T22:07:10Z"}
+{"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-02T22:07:10Z"}
+{"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-02T22:07:10Z"}
