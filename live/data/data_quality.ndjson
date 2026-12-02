@@ -2409,3 +2409,12 @@
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-01T13:07:40Z"}
 {"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-01T13:07:40Z"}
 {"kind":"team_mismatch","detail":"00-0036741: report says LA, roster says SF","player_id":"00-0036741","source":"espn","system_received_at":"2026-12-01T13:07:40Z"}
+{"kind":"team_mismatch","detail":"00-0040534: report says ARI, roster says CIN","player_id":"00-0040534","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"impossible_transition","detail":"00-0040875: IR -> ACTIVE","player_id":"00-0040875","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"team_mismatch","detail":"00-0041342: report says CLE, roster says MIN","player_id":"00-0041342","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"team_mismatch","detail":"00-0039435: report says TEN, roster says SF","player_id":"00-0039435","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"team_mismatch","detail":"00-0038794: report says LAC, roster says CLE","player_id":"00-0038794","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"team_mismatch","detail":"00-0035891: report says MIN, roster says LV","player_id":"00-0035891","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
+{"kind":"team_mismatch","detail":"00-0036741: report says LA, roster says SF","player_id":"00-0036741","source":"espn","system_received_at":"2026-12-02T00:27:08Z"}
