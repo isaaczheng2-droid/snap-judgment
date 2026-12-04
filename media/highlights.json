@@ -2,14 +2,6 @@
  "items": [
   {
    "type": "youtube",
-   "id": "JvKmUH9bHIg",
-   "title": "Panthers at Buccaneers: Week 12 | Game Trailer",
-   "source": "Panthers",
-   "seconds": 52,
-   "uploaded": "2026-12"
-  },
-  {
-   "type": "youtube",
    "id": "gPmgGddDfq4",
    "title": "Rams vs. Chiefs: Thursday Night Lights | Game Trailer",
    "source": "Rams",
@@ -26,34 +18,10 @@
   },
   {
    "type": "youtube",
-   "id": "2t7x8rjkUQo",
-   "title": "Panthers at Saints: Week 10 | Game Trailer",
-   "source": "Panthers",
-   "seconds": 68,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "nrjoZ2gCoqY",
-   "title": "Sights and Sounds: A cinematic recap of the Broncos' division win vs. the Chiefs",
-   "source": "Broncos",
-   "seconds": 790,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "OcVOw20FIkA",
-   "title": "A cinematic recap of the Broncos’ Week 11 win vs. the Raiders | Sights and Sounds",
-   "source": "Broncos",
-   "seconds": 580,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "xh0Zh4Ve-Ng",
-   "title": "Trailer: Packers vs. Cowboys",
-   "source": "Packers",
-   "seconds": 75,
+   "id": "AKP-ez2k1jI",
+   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
+   "source": "Colts",
+   "seconds": 54,
    "uploaded": "2026-11"
   },
   {
@@ -62,14 +30,6 @@
    "title": "Week 12 Game Trailer | Indianapolis Colts vs. New York Giants",
    "source": "Colts",
    "seconds": 32,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "AKP-ez2k1jI",
-   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
-   "source": "Colts",
-   "seconds": 54,
    "uploaded": "2026-11"
   },
   {
@@ -114,10 +74,26 @@
   },
   {
    "type": "youtube",
+   "id": "K5xNiaX4ZCA",
+   "title": "Week 4 Trailer: Ravens vs. Titans at The Bank | Baltimore Ravens",
+   "source": "Ravens",
+   "seconds": 100,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
    "id": "5FUYpeuUsm0",
    "title": "2026 Buffalo Bills Season Hype Video With Ryan Fitzpatrick and Josh Allen!",
    "source": "Bills",
    "seconds": 141,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "5ook1Opv7M0",
+   "title": "2026 Season Trailer | Carolina Panthers",
+   "source": "Panthers",
+   "seconds": 78,
    "uploaded": "2026-10"
   },
   {
@@ -138,18 +114,18 @@
   },
   {
    "type": "youtube",
-   "id": "OT05-kPXi78",
-   "title": "2026 Texans Season Hype Video | ONE CITY. ONE FAMILY. ONE SWARM.",
-   "source": "Texans",
-   "seconds": 121,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
    "id": "pP6hgP5k_gs",
    "title": "Still About Us. #CLEvsJAX Hype Video | Jacksonville Jaguars",
    "source": "Jaguars",
    "seconds": 67,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "s1gZBVxrrvc",
+   "title": "2026 Chiefs Season Hype Video",
+   "source": "Chiefs",
+   "seconds": 75,
    "uploaded": "2026-10"
   },
   {
@@ -194,11 +170,35 @@
   },
   {
    "type": "youtube",
+   "id": "RuJbHATlLXg",
+   "title": "2026 Season Trailer, Featuring Chris Godwin Jr. | Tampa Bay Buccaneers",
+   "source": "Buccaneers",
+   "seconds": 151,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
    "id": "Ue3TIowkHMc",
    "title": "MINDSET 😤 | Kansas City Chiefs 2026 Preseason HYPE Video 🔥",
    "source": "Chiefs",
    "seconds": 67,
    "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
+   "id": "gsx5OLZhoQ0",
+   "title": "Building A Monster | Dallas Cowboys 2026 Hype Video",
+   "source": "Cowboys",
+   "seconds": 144,
+   "uploaded": "2026-04"
+  },
+  {
+   "type": "youtube",
+   "id": "XHejZ8pBKyI",
+   "title": "Sound the Drum | Panthers Wild Card Trailer ft. Stephen Curry",
+   "source": "Panthers",
+   "seconds": 99,
+   "uploaded": "2026-02"
   },
   {
    "type": "youtube",
@@ -210,11 +210,43 @@
   },
   {
    "type": "youtube",
+   "id": "oIAg7QvdIjs",
+   "title": "Climb Higher: The Broncos’ 2025 playoff hype video narrated by Aqib Talib",
+   "source": "Broncos",
+   "seconds": 65,
+   "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
+   "id": "BSkiDbY6XYc",
+   "title": "Playoff trailer | Packers 2025 postseason",
+   "source": "Packers",
+   "seconds": 58,
+   "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
+   "id": "P2RfuapthN8",
+   "title": "J.J. Watt's EPIC playoff message to H-Town 🔥 | Texans Hype",
+   "source": "Texans",
+   "seconds": 138,
+   "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
    "id": "06wkfvvx2No",
    "title": "🔥 PATRIOTS AFC CHAMPIONSHIP PLAYOFF HYPE🔥 | WE ALL WE GOT WE ALL WE NEED",
    "source": "Patriots",
    "seconds": 60,
    "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
+   "id": "l0xd523i4qQ",
+   "title": "The Climb Continues: The Denver Broncos’ 2024 playoff hype video",
+   "source": "Broncos",
+   "seconds": 64,
+   "uploaded": "2025-12"
   },
   {
    "type": "youtube",
@@ -230,14 +262,6 @@
    "title": "IF THEY AIN'T WITH HOUSTON... 👀 | Lecrae's EPIC playoff hype",
    "source": "Texans",
    "seconds": 132,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "eskllONh3pA",
-   "title": "NOISE 🗣️ 2025 Home HYPE Video | Kansas City Chiefs 🔴🟡",
-   "source": "Chiefs",
-   "seconds": 83,
    "uploaded": "2025-12"
   },
   {
@@ -258,14 +282,6 @@
   },
   {
    "type": "youtube",
-   "id": "Y6l6SEqzELY",
-   "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
-   "source": "Buccaneers",
-   "seconds": 60,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
    "id": "Opam9vbrGlg",
    "title": "Seahawks vs Titans Week 12 | Hype Video",
    "source": "Titans",
@@ -278,6 +294,14 @@
    "title": "Find a Way | Commanders vs. Lions Trailer | NFL Divisional Round",
    "source": "Commanders",
    "seconds": 88,
+   "uploaded": "2025-12"
+  },
+  {
+   "type": "youtube",
+   "id": "moH5SX6OixY",
+   "title": "Foot on the Gas | Commanders vs. Eagles Trailer | NFC Championship",
+   "source": "Commanders",
+   "seconds": 89,
    "uploaded": "2025-12"
   },
   {
@@ -354,14 +378,6 @@
   },
   {
    "type": "youtube",
-   "id": "M-jRwvU_CQw",
-   "title": "WELCOME HOME | 2023 Washington Commanders Season Hype Video with Robert Griffin III",
-   "source": "Commanders",
-   "seconds": 83,
-   "uploaded": "2023-12"
-  },
-  {
-   "type": "youtube",
    "id": "11is_ndJ2eI",
    "title": "Are You Afraid of the Dark? | Week 8 Hype Video",
    "source": "Bengals",
@@ -418,14 +434,6 @@
   },
   {
    "type": "youtube",
-   "id": "kYhr3oZB1rc",
-   "title": "Pepsi Hype Video: #DALvsLAC | Dallas Cowboys 2021",
-   "source": "Cowboys",
-   "seconds": 30,
-   "uploaded": "2021-12"
-  },
-  {
-   "type": "youtube",
    "id": "N-z9XYvekIk",
    "title": "Tennessee Titans at Seattle Seahawks | Hype Videos",
    "source": "Titans",
@@ -433,5 +441,5 @@
    "uploaded": "2021-12"
   }
  ],
- "updated": "2026-12-03T11:43:09Z"
+ "updated": "2026-12-04T18:06:26Z"
 }
