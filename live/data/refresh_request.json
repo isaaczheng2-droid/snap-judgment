@@ -1,0 +1,27 @@
+{
+ "reasons": [
+  "Box scores updated: player results and the paper test can be graded",
+  "Chuba Hubbard: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "C.J. Stroud: ACTIVE \u2192 UNKNOWN (Ankle)",
+  "Xavier Gipson: ACTIVE \u2192 UNKNOWN (Groin)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Charles Omenihu: ACTIVE \u2192 UNKNOWN (Rib)"
+ ],
+ "game_ids": [
+  "2026_13_CAR_MIN",
+  "2026_13_DAL_SEA",
+  "2026_13_HOU_PIT",
+  "2026_13_SF_NYG",
+  "2026_13_WAS_TEN"
+ ],
+ "event_ids": [
+  "ev_1796499173_37f0ad9c",
+  "ev_1796499173_7a04a884",
+  "ev_1796499173_4868f65a",
+  "ev_1796499173_49a736a9",
+  "ev_1796499173_69dc339d",
+  "ev_1796499173_a34c2871"
+ ],
+ "requested_at": "2026-12-05T19:33:01Z"
+}
