@@ -2437,3 +2437,6 @@
 {"kind":"team_mismatch","detail":"00-0033319: report says SEA, roster says JAX","player_id":"00-0033319","source":"espn","system_received_at":"2026-12-04T19:55:31Z"}
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-04T19:55:31Z"}
 {"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-04T19:55:31Z"}
+{"kind":"team_mismatch","detail":"00-0033319: report says SEA, roster says JAX","player_id":"00-0033319","source":"espn","system_received_at":"2026-12-05T02:41:46Z"}
+{"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-05T02:41:46Z"}
+{"kind":"unknown_player","detail":"Nate Thomas (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-05T02:41:46Z"}
