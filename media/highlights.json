@@ -2,14 +2,6 @@
  "items": [
   {
    "type": "youtube",
-   "id": "gPmgGddDfq4",
-   "title": "Rams vs. Chiefs: Thursday Night Lights | Game Trailer",
-   "source": "Rams",
-   "seconds": 45,
-   "uploaded": "2026-12"
-  },
-  {
-   "type": "youtube",
    "id": "1CrWWMo7qlY",
    "title": "Buffalo Bills vs Minnesota Vikings OFFICIAL Hype Video! | NFL Week 9 Monday Night Football Trailer",
    "source": "Bills",
@@ -18,18 +10,18 @@
   },
   {
    "type": "youtube",
-   "id": "AKP-ez2k1jI",
-   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
-   "source": "Colts",
-   "seconds": 54,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
    "id": "gPQ9uBhUF7c",
    "title": "Week 12 Game Trailer | Indianapolis Colts vs. New York Giants",
    "source": "Colts",
    "seconds": 32,
+   "uploaded": "2026-11"
+  },
+  {
+   "type": "youtube",
+   "id": "9vLBT9vk0qA",
+   "title": "Week 11 Game Trailer | Colts at Texans",
+   "source": "Colts",
+   "seconds": 57,
    "uploaded": "2026-11"
   },
   {
@@ -46,6 +38,14 @@
    "title": "Let It Rip | Trailer | Raiders vs. Rams",
    "source": "Raiders",
    "seconds": 38,
+   "uploaded": "2026-11"
+  },
+  {
+   "type": "youtube",
+   "id": "ZWwcENl5fGA",
+   "title": "Rams vs. Packers: Hungry for More | Game Trailer",
+   "source": "Rams",
+   "seconds": 61,
    "uploaded": "2026-11"
   },
   {
@@ -70,14 +70,6 @@
    "title": "Shaboozey - \"Let 'Em Know\" | HYPE | Atlanta Falcons",
    "source": "Falcons",
    "seconds": 65,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "K5xNiaX4ZCA",
-   "title": "Week 4 Trailer: Ravens vs. Titans at The Bank | Baltimore Ravens",
-   "source": "Ravens",
-   "seconds": 100,
    "uploaded": "2026-10"
   },
   {
@@ -162,27 +154,11 @@
   },
   {
    "type": "youtube",
-   "id": "DmrHw_aolMA",
-   "title": "Run It Forward | Seattle Seahawks 2026 Season Trailer",
-   "source": "Seahawks",
-   "seconds": 79,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
    "id": "RuJbHATlLXg",
    "title": "2026 Season Trailer, Featuring Chris Godwin Jr. | Tampa Bay Buccaneers",
    "source": "Buccaneers",
    "seconds": 151,
    "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "Ue3TIowkHMc",
-   "title": "MINDSET 😤 | Kansas City Chiefs 2026 Preseason HYPE Video 🔥",
-   "source": "Chiefs",
-   "seconds": 67,
-   "uploaded": "2026-09"
   },
   {
    "type": "youtube",
@@ -218,6 +194,14 @@
   },
   {
    "type": "youtube",
+   "id": "-RXstH6NjhA",
+   "title": "The Broncos’ 2025 AFC Championship Game hype video narrated by Peyton Manning | Climb Higher",
+   "source": "Broncos",
+   "seconds": 74,
+   "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
    "id": "BSkiDbY6XYc",
    "title": "Playoff trailer | Packers 2025 postseason",
    "source": "Packers",
@@ -242,14 +226,6 @@
   },
   {
    "type": "youtube",
-   "id": "l0xd523i4qQ",
-   "title": "The Climb Continues: The Denver Broncos’ 2024 playoff hype video",
-   "source": "Broncos",
-   "seconds": 64,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
    "id": "M8I3QnmQook",
    "title": "Welcome back | Packers 2025 season trailer",
    "source": "Packers",
@@ -266,6 +242,14 @@
   },
   {
    "type": "youtube",
+   "id": "eskllONh3pA",
+   "title": "NOISE 🗣️ 2025 Home HYPE Video | Kansas City Chiefs 🔴🟡",
+   "source": "Chiefs",
+   "seconds": 83,
+   "uploaded": "2025-12"
+  },
+  {
+   "type": "youtube",
    "id": "IvJX0jczYD0",
    "title": "2025 Eagles Hype Video",
    "source": "Eagles",
@@ -274,10 +258,10 @@
   },
   {
    "type": "youtube",
-   "id": "uGQcYEDQoe8",
-   "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
+   "id": "Y6l6SEqzELY",
+   "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
    "source": "Buccaneers",
-   "seconds": 119,
+   "seconds": 60,
    "uploaded": "2025-12"
   },
   {
@@ -354,14 +338,6 @@
   },
   {
    "type": "youtube",
-   "id": "SHilzIjoP64",
-   "title": "Can't Stop Now, We're Better Than Ever | Week 15 Hype Video",
-   "source": "Bengals",
-   "seconds": 61,
-   "uploaded": "2023-12"
-  },
-  {
-   "type": "youtube",
    "id": "jfVypnms8Lo",
    "title": "WEEK 17 HYPE TAPE | DOLPHINS AT PATRIOTS",
    "source": "Dolphins",
@@ -375,6 +351,14 @@
    "source": "Vikings",
    "seconds": 56,
    "uploaded": "2023-12"
+  },
+  {
+   "type": "youtube",
+   "id": "OGCYzQ5bxAg",
+   "title": "IT IS US: AFC Championship Game Hype | Cincinnati Bengals",
+   "source": "Bengals",
+   "seconds": 106,
+   "uploaded": "2022-12"
   },
   {
    "type": "youtube",
@@ -441,5 +425,5 @@
    "uploaded": "2021-12"
   }
  ],
- "updated": "2026-12-04T18:06:26Z"
+ "updated": "2026-12-05T18:07:57Z"
 }
