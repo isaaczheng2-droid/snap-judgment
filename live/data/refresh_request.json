@@ -1,0 +1,32 @@
+{
+ "reasons": [
+  "Chuba Hubbard: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "C.J. Stroud: ACTIVE \u2192 UNKNOWN (Ankle)",
+  "Xavier Gipson: ACTIVE \u2192 UNKNOWN (Groin)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Tony Pollard: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Charles Omenihu: ACTIVE \u2192 UNKNOWN (Rib)",
+  "MIA RT: Austin Jackson \u2192 Chukwuebuka Godrick as the starter",
+  "NE WR: Mack Hollins \u2192 Romeo Doubs as the starter"
+ ],
+ "game_ids": [
+  "2026_13_CAR_MIN",
+  "2026_13_DAL_SEA",
+  "2026_13_HOU_PIT",
+  "2026_13_SF_NYG",
+  "2026_13_WAS_TEN"
+ ],
+ "event_ids": [
+  "ev_1796549414_5c5b132c",
+  "ev_1796549414_5c7093bf",
+  "ev_1796549414_56faae8e",
+  "ev_1796549414_448edbaa",
+  "ev_1796549414_89480cad",
+  "ev_1796549414_2ba545e5",
+  "ev_1796549414_59635ef1",
+  "ev_1796549414_60d5427c",
+  "ev_1796549414_71c9983c"
+ ],
+ "requested_at": "2026-12-06T09:30:33Z"
+}
