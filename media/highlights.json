@@ -2,26 +2,18 @@
  "items": [
   {
    "type": "youtube",
+   "id": "gPmgGddDfq4",
+   "title": "Rams vs. Chiefs: Thursday Night Lights | Game Trailer",
+   "source": "Rams",
+   "seconds": 45,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
    "id": "1CrWWMo7qlY",
    "title": "Buffalo Bills vs Minnesota Vikings OFFICIAL Hype Video! | NFL Week 9 Monday Night Football Trailer",
    "source": "Bills",
    "seconds": 84,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "gPQ9uBhUF7c",
-   "title": "Week 12 Game Trailer | Indianapolis Colts vs. New York Giants",
-   "source": "Colts",
-   "seconds": 32,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "9vLBT9vk0qA",
-   "title": "Week 11 Game Trailer | Colts at Texans",
-   "source": "Colts",
-   "seconds": 57,
    "uploaded": "2026-11"
   },
   {
@@ -38,14 +30,6 @@
    "title": "Let It Rip | Trailer | Raiders vs. Rams",
    "source": "Raiders",
    "seconds": 38,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "ZWwcENl5fGA",
-   "title": "Rams vs. Packers: Hungry for More | Game Trailer",
-   "source": "Rams",
-   "seconds": 61,
    "uploaded": "2026-11"
   },
   {
@@ -122,6 +106,14 @@
   },
   {
    "type": "youtube",
+   "id": "aChK-tugNBQ",
+   "title": "Rams vs. 49ers: Melbourne, You're In For A Treat | Game Trailer",
+   "source": "Rams",
+   "seconds": 81,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
    "id": "0fbKm66MxLU",
    "title": "PATRIOTS 2026 SEASON HYPE SET TO DREAM ON BY AEROSMITH 🔥",
    "source": "Patriots",
@@ -154,10 +146,26 @@
   },
   {
    "type": "youtube",
+   "id": "DmrHw_aolMA",
+   "title": "Run It Forward | Seattle Seahawks 2026 Season Trailer",
+   "source": "Seahawks",
+   "seconds": 79,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
    "id": "RuJbHATlLXg",
    "title": "2026 Season Trailer, Featuring Chris Godwin Jr. | Tampa Bay Buccaneers",
    "source": "Buccaneers",
    "seconds": 151,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "3_IQxSdEajc",
+   "title": "Iron's Hot, Time To Strike | Washington Commanders 2026 Season Trailer | NFL",
+   "source": "Commanders",
+   "seconds": 123,
    "uploaded": "2026-10"
   },
   {
@@ -226,14 +234,6 @@
   },
   {
    "type": "youtube",
-   "id": "M8I3QnmQook",
-   "title": "Welcome back | Packers 2025 season trailer",
-   "source": "Packers",
-   "seconds": 93,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
    "id": "EpPnNNxEDD0",
    "title": "IF THEY AIN'T WITH HOUSTON... 👀 | Lecrae's EPIC playoff hype",
    "source": "Texans",
@@ -258,10 +258,10 @@
   },
   {
    "type": "youtube",
-   "id": "Y6l6SEqzELY",
-   "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
+   "id": "uGQcYEDQoe8",
+   "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
    "source": "Buccaneers",
-   "seconds": 60,
+   "seconds": 119,
    "uploaded": "2025-12"
   },
   {
@@ -278,14 +278,6 @@
    "title": "Find a Way | Commanders vs. Lions Trailer | NFL Divisional Round",
    "source": "Commanders",
    "seconds": 88,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "moH5SX6OixY",
-   "title": "Foot on the Gas | Commanders vs. Eagles Trailer | NFC Championship",
-   "source": "Commanders",
-   "seconds": 89,
    "uploaded": "2025-12"
   },
   {
@@ -370,10 +362,10 @@
   },
   {
    "type": "youtube",
-   "id": "weerRdCbCVo",
-   "title": "This Is What It Feels Like To Bring It Home | Super Bowl LVI Hype Video",
-   "source": "Rams",
-   "seconds": 61,
+   "id": "5ADp4CdkjlE",
+   "title": "HYPE VIDEO: David Bakhtiari Returns | Green Bay Packers",
+   "source": "Packers",
+   "seconds": 152,
    "uploaded": "2022-12"
   },
   {
@@ -425,5 +417,5 @@
    "uploaded": "2021-12"
   }
  ],
- "updated": "2026-12-05T18:07:57Z"
+ "updated": "2026-12-06T17:58:36Z"
 }
