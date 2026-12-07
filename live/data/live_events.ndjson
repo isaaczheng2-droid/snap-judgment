@@ -56490,3 +56490,20 @@
 {"event_id":"ev_1796610857_9f85757e","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_13_WAS_TEN","player_id":"00-0036628","team_id":"WAS","severity":"LOW","previous_value":"ACTIVE","new_value":"UNKNOWN","detail":"John Bates: ACTIVE \u2192 UNKNOWN (Shoulder)","source":"nflverse:injuries","occurred_at":"2026-12-07T02:34:17Z","received_at":"2026-12-07T02:34:17Z","processed":false,"prediction_recalculated":false,"impact_tier":"LOW","impact_reasons":["depth rank 3"],"player_name":"John Bates","system_received_at":"2026-12-07T02:34:17Z"}
 {"event_id":"ev_1796610857_1995be84","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_13_WAS_TEN","player_id":"00-0039149","team_id":"WAS","severity":"LOW","previous_value":"ACTIVE","new_value":"UNKNOWN","detail":"Quan Martin: ACTIVE \u2192 UNKNOWN (Shoulder)","source":"nflverse:injuries","occurred_at":"2026-12-07T02:34:17Z","received_at":"2026-12-07T02:34:17Z","processed":false,"prediction_recalculated":false,"impact_tier":"LOW","impact_reasons":["depth rank 2"],"player_name":"Quan Martin","system_received_at":"2026-12-07T02:34:17Z"}
 {"event_id":"ev_1796610857_4ea9c0f2","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_13_LAC_TB","player_id":"00-0040065","team_id":"LAC","severity":"LOW","previous_value":"SUSPENDED","new_value":"IR","detail":"Isas Waxter: SUSPENDED \u2192 IR","source":"nflverse:rosters","occurred_at":"2026-12-07T02:34:17Z","received_at":"2026-12-07T02:34:17Z","processed":false,"prediction_recalculated":false,"impact_tier":"LOW","impact_reasons":["depth rank 2"],"player_name":"Isas Waxter","system_received_at":"2026-12-07T02:34:17Z"}
+{"event_id":"ev_1796610857_103a2bb4","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_92f00e49","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_7482fb23","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_e04d8d12","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_e4ae5b0c","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_415b21cf","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_4ea9c0f2","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_97cfd389","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_9f85757e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_1995be84","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_acb5d469","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_077e9f34","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_7c045c87","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_2647b4b0","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_a2b54063","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_c13c66f7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
+{"event_id":"ev_1796610857_2641b5ae","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-07T02:43:18Z"}
