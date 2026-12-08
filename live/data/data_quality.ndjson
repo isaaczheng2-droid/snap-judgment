@@ -2460,3 +2460,5 @@
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-07T09:01:45Z"}
 {"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-07T23:21:16Z"}
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-07T23:21:16Z"}
+{"kind":"team_mismatch","detail":"00-0038616: report says NO, roster says PHI","player_id":"00-0038616","source":"espn","system_received_at":"2026-12-08T07:23:42Z"}
+{"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-08T07:23:42Z"}
