@@ -2,14 +2,6 @@
  "items": [
   {
    "type": "youtube",
-   "id": "gPmgGddDfq4",
-   "title": "Rams vs. Chiefs: Thursday Night Lights | Game Trailer",
-   "source": "Rams",
-   "seconds": 45,
-   "uploaded": "2026-12"
-  },
-  {
-   "type": "youtube",
    "id": "1CrWWMo7qlY",
    "title": "Buffalo Bills vs Minnesota Vikings OFFICIAL Hype Video! | NFL Week 9 Monday Night Football Trailer",
    "source": "Bills",
@@ -50,6 +42,14 @@
   },
   {
    "type": "youtube",
+   "id": "ZWwcENl5fGA",
+   "title": "Rams vs. Packers: Hungry for More | Game Trailer",
+   "source": "Rams",
+   "seconds": 61,
+   "uploaded": "2026-11"
+  },
+  {
+   "type": "youtube",
    "id": "YXEbFsRqg_s",
    "title": "The Perfect Storm. | Week 1 Game Day Trailer",
    "source": "Cardinals",
@@ -58,18 +58,10 @@
   },
   {
    "type": "youtube",
-   "id": "CXVvfw9vooA",
-   "title": "Back at Home | HYPE | Atlanta Falcons",
+   "id": "UMHBj1NfZl4",
+   "title": "\"Remind Them.\" | HYPE | Atlanta Falcons",
    "source": "Falcons",
-   "seconds": 54,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "Iumv8hVy_uE",
-   "title": "Shaboozey - \"Let 'Em Know\" | HYPE | Atlanta Falcons",
-   "source": "Falcons",
-   "seconds": 65,
+   "seconds": 64,
    "uploaded": "2026-10"
   },
   {
@@ -114,14 +106,6 @@
   },
   {
    "type": "youtube",
-   "id": "s1gZBVxrrvc",
-   "title": "2026 Chiefs Season Hype Video",
-   "source": "Chiefs",
-   "seconds": 75,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
    "id": "aChK-tugNBQ",
    "title": "Rams vs. 49ers: Melbourne, You're In For A Treat | Game Trailer",
    "source": "Rams",
@@ -154,11 +138,35 @@
   },
   {
    "type": "youtube",
+   "id": "DmrHw_aolMA",
+   "title": "Run It Forward | Seattle Seahawks 2026 Season Trailer",
+   "source": "Seahawks",
+   "seconds": 79,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "RuJbHATlLXg",
+   "title": "2026 Season Trailer, Featuring Chris Godwin Jr. | Tampa Bay Buccaneers",
+   "source": "Buccaneers",
+   "seconds": 151,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
    "id": "3_IQxSdEajc",
    "title": "Iron's Hot, Time To Strike | Washington Commanders 2026 Season Trailer | NFL",
    "source": "Commanders",
    "seconds": 123,
    "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "Ue3TIowkHMc",
+   "title": "MINDSET 😤 | Kansas City Chiefs 2026 Preseason HYPE Video 🔥",
+   "source": "Chiefs",
+   "seconds": 67,
+   "uploaded": "2026-09"
   },
   {
    "type": "youtube",
@@ -186,34 +194,10 @@
   },
   {
    "type": "youtube",
-   "id": "cXr9ViT0dVk",
-   "title": "2025 Chicago Bears playoff hype narrated by Common",
-   "source": "Bears",
-   "seconds": 86,
-   "uploaded": "2026-02"
-  },
-  {
-   "type": "youtube",
-   "id": "oIAg7QvdIjs",
-   "title": "Climb Higher: The Broncos’ 2025 playoff hype video narrated by Aqib Talib",
-   "source": "Broncos",
-   "seconds": 65,
-   "uploaded": "2026-02"
-  },
-  {
-   "type": "youtube",
    "id": "-RXstH6NjhA",
    "title": "The Broncos’ 2025 AFC Championship Game hype video narrated by Peyton Manning | Climb Higher",
    "source": "Broncos",
    "seconds": 74,
-   "uploaded": "2026-02"
-  },
-  {
-   "type": "youtube",
-   "id": "BSkiDbY6XYc",
-   "title": "Playoff trailer | Packers 2025 postseason",
-   "source": "Packers",
-   "seconds": 58,
    "uploaded": "2026-02"
   },
   {
@@ -239,6 +223,46 @@
    "source": "Patriots",
    "seconds": 66,
    "uploaded": "2026-02"
+  },
+  {
+   "type": "youtube",
+   "id": "cXr9ViT0dVk",
+   "title": "2025 Chicago Bears playoff hype narrated by Common",
+   "source": "Bears",
+   "seconds": 86,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
+   "id": "oIAg7QvdIjs",
+   "title": "Climb Higher: The Broncos’ 2025 playoff hype video narrated by Aqib Talib",
+   "source": "Broncos",
+   "seconds": 65,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
+   "id": "BSkiDbY6XYc",
+   "title": "Playoff trailer | Packers 2025 postseason",
+   "source": "Packers",
+   "seconds": 58,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
+   "id": "x3GuCtK1yG8",
+   "title": "Chiefs vs Titans Week 16 | Hype Video",
+   "source": "Titans",
+   "seconds": 33,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
+   "id": "tMCMrft1pCY",
+   "title": "Atlanta Falcons x JID 'Glory' | 2025 Season Kickoff Hype ft. Michael Vick",
+   "source": "Falcons",
+   "seconds": 130,
+   "uploaded": "2025-12"
   },
   {
    "type": "youtube",
@@ -270,14 +294,6 @@
    "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
    "source": "Buccaneers",
    "seconds": 119,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "Y6l6SEqzELY",
-   "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
-   "source": "Buccaneers",
-   "seconds": 60,
    "uploaded": "2025-12"
   },
   {
@@ -415,23 +431,7 @@
    "source": "Browns",
    "seconds": 42,
    "uploaded": "2021-12"
-  },
-  {
-   "type": "youtube",
-   "id": "gXB-H9LBXwY",
-   "title": "No Room For Error | 2021 Week 7 Seahawks vs New Orleans Saints Hype Video",
-   "source": "Seahawks",
-   "seconds": 69,
-   "uploaded": "2021-12"
-  },
-  {
-   "type": "youtube",
-   "id": "N-z9XYvekIk",
-   "title": "Tennessee Titans at Seattle Seahawks | Hype Videos",
-   "source": "Titans",
-   "seconds": 59,
-   "uploaded": "2021-12"
   }
  ],
- "updated": "2026-12-07T22:59:07Z"
+ "updated": "2026-12-08T21:27:33Z"
 }
