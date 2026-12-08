@@ -87,3 +87,10 @@
 {"at": "2026-12-02T06:43:25Z", "event": "measure", "graded_rows": 2978, "mae": 6.244, "vs_naive": 0.056}
 {"at": "2026-12-02T06:46:43Z", "event": "candidate_skipped", "candidate": "script_volume", "reason": "play-by-play not on file; script features cannot be built"}
 {"at": "2026-12-02T06:46:43Z", "event": "experiment", "id": "exp-2026-12-02-18f249", "candidates": 4, "accepted": 0, "promoted": "none", "current_mae": 5.504, "naive_mae": 5.649}
+{"at": "2026-12-08T21:15:29Z", "event": "fetch", "reason": "data directory empty; downloading sources"}
+{"at": "2026-12-08T21:15:38Z", "event": "collect", "data_version": "553305afa3fc", "sources": 9}
+{"at": "2026-12-08T21:15:38Z", "event": "forecasts", "recorded": 0, "skipped_after_kickoff": 0, "week": 14}
+{"at": "2026-12-08T21:15:39Z", "event": "actuals", "graded": 0, "corrections": 0, "pending": 227}
+{"at": "2026-12-08T21:15:39Z", "event": "measure", "graded_rows": 3259, "mae": 6.24, "vs_naive": 0.0571}
+{"at": "2026-12-08T21:18:59Z", "event": "candidate_skipped", "candidate": "script_volume", "reason": "play-by-play not on file; script features cannot be built"}
+{"at": "2026-12-08T21:18:59Z", "event": "experiment", "id": "exp-2026-12-08-494575", "candidates": 4, "accepted": 0, "promoted": "none", "current_mae": 5.504, "naive_mae": 5.649}
