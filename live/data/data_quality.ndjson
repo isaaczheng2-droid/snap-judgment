@@ -2464,3 +2464,5 @@
 {"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-08T07:23:42Z"}
 {"kind":"team_mismatch","detail":"00-0038616: report says NO, roster says PHI","player_id":"00-0038616","source":"espn","system_received_at":"2026-12-08T08:38:21Z"}
 {"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-08T08:38:21Z"}
+{"kind":"team_mismatch","detail":"00-0038616: report says NO, roster says PHI","player_id":"00-0038616","source":"espn","system_received_at":"2026-12-08T09:03:57Z"}
+{"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-08T09:03:57Z"}
