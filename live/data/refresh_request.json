@@ -1,0 +1,42 @@
+{
+ "reasons": [
+  "KC Concepcion: ACTIVE \u2192 QUESTIONABLE (Hamstring)",
+  "DeVonta Smith: ACTIVE \u2192 QUESTIONABLE",
+  "Malik Nabers: ACTIVE \u2192 QUESTIONABLE (Heel)",
+  "Alontae Taylor: QUESTIONABLE \u2192 ACTIVE",
+  "Charvarius Ward: QUESTIONABLE \u2192 ACTIVE",
+  "Gervon Dexter Sr.: no report \u2192 QUESTIONABLE (Knee)",
+  "Christian Barmore: QUESTIONABLE \u2192 ACTIVE (Knee)",
+  "Carlton Davis III: QUESTIONABLE \u2192 ACTIVE (Knee)",
+  "Myles Price: QUESTIONABLE \u2192 OUT (Groin)",
+  "Mike Evans: ACTIVE \u2192 QUESTIONABLE (Achilles)",
+  "Quinshon Judkins: ACTIVE \u2192 QUESTIONABLE (Concussion)",
+  "Michael Penix Jr.: OUT \u2192 IR (Shoulder)"
+ ],
+ "game_ids": [
+  "2026_14_ATL_CLE",
+  "2026_14_IND_PHI",
+  "2026_14_LA_SF",
+  "2026_14_MIN_NE",
+  "2026_14_NYG_SEA",
+  "2026_14_TEN_DET"
+ ],
+ "event_ids": [
+  "ev_1796852819_a42de711",
+  "ev_1796852819_ebed0c5a",
+  "ev_1796852819_91e6c74f",
+  "ev_1796852819_b807ee85",
+  "ev_1796852819_c8895f5b",
+  "ev_1796852819_d224859b",
+  "ev_1796852819_99088f1d",
+  "ev_1796852819_5bdfa09c",
+  "ev_1796852819_64a921da",
+  "ev_1796852819_78fe1177",
+  "ev_1796852819_0ae4b81e",
+  "ev_1796852819_8653daec",
+  "ev_1796852819_6f41f07f",
+  "ev_1796852819_a03a2eb3",
+  "ev_1796852819_15405443"
+ ],
+ "requested_at": "2026-12-09T21:47:11Z"
+}

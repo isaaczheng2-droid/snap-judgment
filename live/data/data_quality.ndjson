@@ -2472,3 +2472,5 @@
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-09T06:12:42Z"}
 {"kind":"team_mismatch","detail":"00-0038616: report says NO, roster says PHI","player_id":"00-0038616","source":"espn","system_received_at":"2026-12-09T06:12:42Z"}
 {"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-09T06:12:42Z"}
+{"kind":"unknown_player","detail":"Tariq Castro-Fields (PHI) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-09T21:46:59Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-09T21:46:59Z"}
