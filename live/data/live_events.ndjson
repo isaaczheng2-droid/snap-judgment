@@ -57185,3 +57185,19 @@
 {"event_id":"ev_1796796762_f6d32f26","event_type":"RETURN_DATE_CHANGE","game_id":"2026_14_CHI_MIA","player_id":"00-0041579","team_id":"MIA","severity":"LOW","previous_value":"2026-12-20","new_value":"2027-01-10","detail":"Seydou Traore: estimated return 2026-12-20 \u2192 2027-01-10","source":"espn","occurred_at":"2026-12-08T22:37:00Z","received_at":"2026-12-09T06:12:42Z","processed":false,"prediction_recalculated":false,"player_name":"Seydou Traore","system_received_at":"2026-12-09T06:12:43Z"}
 {"event_id":"ev_1796796762_23241ab7","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_14_CHI_MIA","player_id":"00-0041533","team_id":"MIA","severity":"HIGH","previous_value":"OUT","new_value":"IR","detail":"Chris Johnson: OUT \u2192 IR (Shoulder)","source":"espn","occurred_at":"2026-12-08T22:28:00Z","received_at":"2026-12-09T06:12:42Z","processed":false,"prediction_recalculated":false,"impact_tier":"HIGH","impact_reasons":["starter (depth chart rank 1)"],"player_name":"Chris Johnson","system_received_at":"2026-12-09T06:12:43Z"}
 {"event_id":"ev_1796796762_522219f3","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_14_TB_BAL","player_id":"00-0039051","team_id":"TB","severity":"LOW","previous_value":"ACTIVE","new_value":"IR","detail":"Josh Hayes: ACTIVE \u2192 IR","source":"nflverse:rosters","occurred_at":"2026-12-09T06:12:42Z","received_at":"2026-12-09T06:12:42Z","processed":false,"prediction_recalculated":false,"impact_tier":"LOW","impact_reasons":["depth rank 3"],"player_name":"Josh Hayes","system_received_at":"2026-12-09T06:12:43Z"}
+{"event_id":"ev_1796796762_cd543606","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_905770b5","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_ac051d50","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_0b7cd4df","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_a91a7dd8","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_522219f3","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_93ed0715","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_f784cde0","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_bf240b4f","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_6ee2594e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_2ed64dd2","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_50368703","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_f6d32f26","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_23241ab7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_62b29ad3","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
+{"event_id":"ev_1796796762_1512771f","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-09T06:17:52Z"}
