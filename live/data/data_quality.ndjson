@@ -2469,3 +2469,6 @@
 {"kind":"impossible_transition","detail":"00-0033051: IR -> ACTIVE","player_id":"00-0033051","source":"espn","system_received_at":"2026-12-08T20:56:02Z"}
 {"kind":"team_mismatch","detail":"00-0038616: report says NO, roster says PHI","player_id":"00-0038616","source":"espn","system_received_at":"2026-12-08T20:56:02Z"}
 {"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-08T20:56:02Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-09T06:12:42Z"}
+{"kind":"team_mismatch","detail":"00-0038616: report says NO, roster says PHI","player_id":"00-0038616","source":"espn","system_received_at":"2026-12-09T06:12:42Z"}
+{"kind":"team_mismatch","detail":"00-0036158: report says JAX, roster says DEN","player_id":"00-0036158","source":"espn","system_received_at":"2026-12-09T06:12:42Z"}

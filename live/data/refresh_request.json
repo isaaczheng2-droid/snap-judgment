@@ -1,0 +1,19 @@
+{
+ "reasons": [
+  "Javonte Williams: ACTIVE \u2192 QUESTIONABLE (Ankle)",
+  "CeeDee Lamb: ACTIVE \u2192 QUESTIONABLE (Ankle)",
+  "Marcus Jones: QUESTIONABLE \u2192 ACTIVE",
+  "Chris Johnson: OUT \u2192 IR (Shoulder)"
+ ],
+ "game_ids": [
+  "2026_14_CHI_MIA",
+  "2026_14_MIN_NE"
+ ],
+ "event_ids": [
+  "ev_1796796762_8420c1cd",
+  "ev_1796796762_51b893db",
+  "ev_1796796762_905770b5",
+  "ev_1796796762_23241ab7"
+ ],
+ "requested_at": "2026-12-09T06:12:43Z"
+}
