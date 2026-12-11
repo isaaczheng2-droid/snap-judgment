@@ -1,0 +1,24 @@
+{
+ "reasons": [
+  "Window finished: Thursday 8:15 PM ET game (1 final)",
+  "Box scores updated: player results and the paper test can be graded",
+  "Marcus Jones: ACTIVE \u2192 QUESTIONABLE (Chest)",
+  "Saquon Barkley: ACTIVE \u2192 UNKNOWN (Neck)",
+  "Joe Milton III: ACTIVE \u2192 UNKNOWN (Quadricep)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "HOU LT: Aireontae Ersery \u2192 Blake Fisher as the starter"
+ ],
+ "game_ids": [
+  "2026_14_IND_PHI",
+  "2026_14_LA_SF",
+  "2026_14_MIN_NE"
+ ],
+ "event_ids": [
+  "ev_1796988100_a10835d9",
+  "ev_1796988100_34523e13",
+  "ev_1796988100_847bfef1",
+  "ev_1796988100_f2be3159",
+  "ev_1796988100_52e2d62b"
+ ],
+ "requested_at": "2026-12-11T11:21:47Z"
+}

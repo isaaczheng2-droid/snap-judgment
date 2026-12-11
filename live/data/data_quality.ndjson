@@ -2477,3 +2477,5 @@
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-10T10:00:23Z"}
 {"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-11T03:54:51Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-11T03:54:51Z"}
+{"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-11T11:21:40Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (NYG) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-11T11:21:40Z"}
