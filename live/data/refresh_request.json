@@ -1,0 +1,50 @@
+{
+ "reasons": [
+  "Jalen Carter: UNKNOWN \u2192 ACTIVE (Hand)",
+  "Jarran Reed: ACTIVE \u2192 QUESTIONABLE (Toe)",
+  "Jermod McCoy: QUESTIONABLE \u2192 ACTIVE",
+  "Carson Wentz: ACTIVE \u2192 INACTIVE",
+  "Cor'Dale Flott: ACTIVE \u2192 QUESTIONABLE (Illness)",
+  "Barion Brown: DOUBTFUL \u2192 OUT (Knee)",
+  "Kyle Williams: ACTIVE \u2192 INACTIVE",
+  "Eric Gregory: no report \u2192 INACTIVE",
+  "Dametrious Crownover: ACTIVE \u2192 INACTIVE",
+  "Channing Canada: no report \u2192 INACTIVE",
+  "Marcus Bryant: ACTIVE \u2192 INACTIVE",
+  "Max Brosmer: ACTIVE \u2192 INACTIVE"
+ ],
+ "game_ids": [
+  "2026_14_HOU_WAS",
+  "2026_14_IND_PHI",
+  "2026_14_KC_CIN",
+  "2026_14_LAC_LV",
+  "2026_14_MIN_NE",
+  "2026_14_NO_CAR",
+  "2026_14_NYG_SEA",
+  "2026_14_TB_BAL",
+  "2026_14_TEN_DET"
+ ],
+ "event_ids": [
+  "ev_1796961291_e32d966e",
+  "ev_1796961291_aab8e405",
+  "ev_1796961291_96776a48",
+  "ev_1796961291_1b593a00",
+  "ev_1796961291_7cf76e7a",
+  "ev_1796961291_673532e0",
+  "ev_1796961291_d7f0bef1",
+  "ev_1796961291_cd2fc1d4",
+  "ev_1796961291_23d4b053",
+  "ev_1796961291_f73e86f7",
+  "ev_1796961291_8f8e6490",
+  "ev_1796961291_de2dab69",
+  "ev_1796961291_bdf592ad",
+  "ev_1796961291_61a78368",
+  "ev_1796961291_945e687b",
+  "ev_1796961291_f95edabb",
+  "ev_1796961291_745c5993",
+  "ev_1796961291_1de3e4a3",
+  "ev_1796961291_2d080d5e",
+  "ev_1796961291_601ee08b"
+ ],
+ "requested_at": "2026-12-11T03:55:01Z"
+}
