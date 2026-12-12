@@ -50,14 +50,6 @@
   },
   {
    "type": "youtube",
-   "id": "Iumv8hVy_uE",
-   "title": "Shaboozey - \"Let 'Em Know\" | HYPE | Atlanta Falcons",
-   "source": "Falcons",
-   "seconds": 65,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
    "id": "CXVvfw9vooA",
    "title": "Back at Home | HYPE | Atlanta Falcons",
    "source": "Falcons",
@@ -66,10 +58,10 @@
   },
   {
    "type": "youtube",
-   "id": "5ook1Opv7M0",
-   "title": "2026 Season Trailer | Carolina Panthers",
-   "source": "Panthers",
-   "seconds": 78,
+   "id": "Iumv8hVy_uE",
+   "title": "Shaboozey - \"Let 'Em Know\" | HYPE | Atlanta Falcons",
+   "source": "Falcons",
+   "seconds": 65,
    "uploaded": "2026-10"
   },
   {
@@ -78,22 +70,6 @@
    "title": "The Mission Begins | 2026 Dallas Cowboys Hype Video",
    "source": "Cowboys",
    "seconds": 65,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "RJyJjZ0GHP8",
-   "title": "Trailer: Packers at Jets",
-   "source": "Packers",
-   "seconds": 45,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "s1gZBVxrrvc",
-   "title": "2026 Chiefs Season Hype Video",
-   "source": "Chiefs",
-   "seconds": 75,
    "uploaded": "2026-10"
   },
   {
@@ -126,6 +102,14 @@
    "title": "2026 Buffalo Bills Season Hype Video With Ryan Fitzpatrick and Josh Allen!",
    "source": "Bills",
    "seconds": 141,
+   "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
+   "id": "5ook1Opv7M0",
+   "title": "2026 Season Trailer | Carolina Panthers",
+   "source": "Panthers",
+   "seconds": 78,
    "uploaded": "2026-09"
   },
   {
@@ -166,7 +150,7 @@
    "title": "Building A Monster | Dallas Cowboys 2026 Hype Video",
    "source": "Cowboys",
    "seconds": 144,
-   "uploaded": "2026-04"
+   "uploaded": "2026-03"
   },
   {
    "type": "youtube",
@@ -178,10 +162,10 @@
   },
   {
    "type": "youtube",
-   "id": "e4dGduoC8PQ",
-   "title": "Best Cinematic Shots of the 2025 Season | Miami Dolphins",
-   "source": "Dolphins",
-   "seconds": 160,
+   "id": "DTFSRbNPLvM",
+   "title": "QB Bo Nix narrates Broncos' #NEvsDEN hype video | Climb Higher",
+   "source": "Broncos",
+   "seconds": 96,
    "uploaded": "2026-02"
   },
   {
@@ -194,26 +178,10 @@
   },
   {
    "type": "youtube",
-   "id": "XHejZ8pBKyI",
-   "title": "Sound the Drum | Panthers Wild Card Trailer ft. Stephen Curry",
-   "source": "Panthers",
-   "seconds": 99,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
    "id": "cXr9ViT0dVk",
    "title": "2025 Chicago Bears playoff hype narrated by Common",
    "source": "Bears",
    "seconds": 86,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
-   "id": "oIAg7QvdIjs",
-   "title": "Climb Higher: The Broncos’ 2025 playoff hype video narrated by Aqib Talib",
-   "source": "Broncos",
-   "seconds": 65,
    "uploaded": "2026-01"
   },
   {
@@ -234,6 +202,22 @@
   },
   {
    "type": "youtube",
+   "id": "x3GuCtK1yG8",
+   "title": "Chiefs vs Titans Week 16 | Hype Video",
+   "source": "Titans",
+   "seconds": 33,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
+   "id": "M8I3QnmQook",
+   "title": "Welcome back | Packers 2025 season trailer",
+   "source": "Packers",
+   "seconds": 93,
+   "uploaded": "2025-12"
+  },
+  {
+   "type": "youtube",
    "id": "EpPnNNxEDD0",
    "title": "IF THEY AIN'T WITH HOUSTON... 👀 | Lecrae's EPIC playoff hype",
    "source": "Texans",
@@ -242,18 +226,18 @@
   },
   {
    "type": "youtube",
-   "id": "THohdR9TUr0",
-   "title": "Not Done Yet. | Los Angeles Rams 2024 Playoff Trailer",
-   "source": "Rams",
-   "seconds": 113,
+   "id": "eskllONh3pA",
+   "title": "NOISE 🗣️ 2025 Home HYPE Video | Kansas City Chiefs 🔴🟡",
+   "source": "Chiefs",
+   "seconds": 83,
    "uploaded": "2025-12"
   },
   {
    "type": "youtube",
-   "id": "IvJX0jczYD0",
-   "title": "2025 Eagles Hype Video",
-   "source": "Eagles",
-   "seconds": 344,
+   "id": "THohdR9TUr0",
+   "title": "Not Done Yet. | Los Angeles Rams 2024 Playoff Trailer",
+   "source": "Rams",
+   "seconds": 113,
    "uploaded": "2025-12"
   },
   {
@@ -346,10 +330,26 @@
   },
   {
    "type": "youtube",
+   "id": "jfVypnms8Lo",
+   "title": "WEEK 17 HYPE TAPE | DOLPHINS AT PATRIOTS",
+   "source": "Dolphins",
+   "seconds": 71,
+   "uploaded": "2023-12"
+  },
+  {
+   "type": "youtube",
    "id": "IMAGtvbMMPE",
    "title": "Minnesota Vikings 2022 Winter Whiteout Hype Video",
    "source": "Vikings",
    "seconds": 56,
+   "uploaded": "2023-12"
+  },
+  {
+   "type": "youtube",
+   "id": "XzUs-o2SvFg",
+   "title": "HYPE VIDEO 🔥 Philadelphia Eagles vs NY Giants NFL Playoffs",
+   "source": "Eagles",
+   "seconds": 97,
    "uploaded": "2023-12"
   },
   {
@@ -362,10 +362,10 @@
   },
   {
    "type": "youtube",
-   "id": "11is_ndJ2eI",
-   "title": "Are You Afraid of the Dark? | Week 8 Hype Video",
+   "id": "eQq5s_dPg_U",
+   "title": "There Is A Fire Within Us | Week 1 Hype Video",
    "source": "Bengals",
-   "seconds": 82,
+   "seconds": 88,
    "uploaded": "2022-12"
   },
   {
@@ -418,12 +418,12 @@
   },
   {
    "type": "youtube",
-   "id": "N-z9XYvekIk",
-   "title": "Tennessee Titans at Seattle Seahawks | Hype Videos",
-   "source": "Titans",
-   "seconds": 59,
-   "uploaded": "2021-12"
+   "id": "5FLvLJ5iC80",
+   "title": "BACK IN BLACK || Carolina Panthers NFL Hype Video",
+   "source": "Panthers",
+   "seconds": 71,
+   "uploaded": "2020-12"
   }
  ],
- "updated": "2026-12-11T02:43:35Z"
+ "updated": "2026-12-12T02:34:53Z"
 }
