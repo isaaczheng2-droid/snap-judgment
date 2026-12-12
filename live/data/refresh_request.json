@@ -1,0 +1,47 @@
+{
+ "reasons": [
+  "Box scores updated: player results and the paper test can be graded",
+  "Jonathan Jones: QUESTIONABLE \u2192 OUT (Ankle)",
+  "Josh Wallace: no report \u2192 DOUBTFUL (Hamstring)",
+  "Jarran Reed: QUESTIONABLE \u2192 DOUBTFUL (Toe)",
+  "Amik Robertson: QUESTIONABLE \u2192 ACTIVE (Ankle)",
+  "Byron Young: QUESTIONABLE \u2192 ACTIVE (Knee)",
+  "Quinyon Mitchell: QUESTIONABLE \u2192 ACTIVE (Quadricep)",
+  "Derius Davis: QUESTIONABLE \u2192 ACTIVE (Concussion)",
+  "Maxx Crosby: QUESTIONABLE \u2192 ACTIVE (Back)",
+  "Cor'Dale Flott: QUESTIONABLE \u2192 ACTIVE (Illness)",
+  "Teair Tart: QUESTIONABLE \u2192 ACTIVE (Illness)",
+  "Cam Skattebo: QUESTIONABLE \u2192 ACTIVE (Calf)"
+ ],
+ "game_ids": [
+  "2026_14_ATL_CLE",
+  "2026_14_HOU_WAS",
+  "2026_14_IND_PHI",
+  "2026_14_LAC_LV",
+  "2026_14_LA_SF",
+  "2026_14_MIN_NE",
+  "2026_14_NYG_SEA",
+  "2026_14_PIT_JAX",
+  "2026_14_TEN_DET"
+ ],
+ "event_ids": [
+  "ev_1797075126_971ac96a",
+  "ev_1797075126_77c4de04",
+  "ev_1797075126_038a9413",
+  "ev_1797075126_d0bdbfd3",
+  "ev_1797075126_763d6e12",
+  "ev_1797075126_f485220f",
+  "ev_1797075126_111fc90b",
+  "ev_1797075126_e683f439",
+  "ev_1797075126_1adae091",
+  "ev_1797075126_97c887c1",
+  "ev_1797075126_621ecc5c",
+  "ev_1797075126_0310fe1a",
+  "ev_1797075126_a1774843",
+  "ev_1797075126_61a72847",
+  "ev_1797075126_c81e5fee",
+  "ev_1797075126_f065b38d",
+  "ev_1797075126_909bf860"
+ ],
+ "requested_at": "2026-12-12T11:32:19Z"
+}
