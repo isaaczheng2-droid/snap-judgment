@@ -2488,3 +2488,4 @@
 {"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-13T03:20:35Z"}
 {"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-13T18:31:53Z"}
 {"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-14T04:15:38Z"}
+{"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-14T08:19:12Z"}
