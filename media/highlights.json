@@ -10,18 +10,34 @@
   },
   {
    "type": "youtube",
-   "id": "AKP-ez2k1jI",
-   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
-   "source": "Colts",
-   "seconds": 54,
+   "id": "AxZYSlICMHY",
+   "title": "Legacy 🐆 #PITvsJAX MNF Hype Video | Jacksonville Jaguars",
+   "source": "Jaguars",
+   "seconds": 78,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
+   "id": "1CrWWMo7qlY",
+   "title": "Buffalo Bills vs Minnesota Vikings OFFICIAL Hype Video! | NFL Week 9 Monday Night Football Trailer",
+   "source": "Bills",
+   "seconds": 84,
    "uploaded": "2026-11"
   },
   {
    "type": "youtube",
-   "id": "bBOMaQb913Q",
-   "title": "#INDvsJAX Rivalries Hype Video | Jacksonville Jaguars",
-   "source": "Jaguars",
-   "seconds": 81,
+   "id": "xh0Zh4Ve-Ng",
+   "title": "Trailer: Packers vs. Cowboys",
+   "source": "Packers",
+   "seconds": 75,
+   "uploaded": "2026-11"
+  },
+  {
+   "type": "youtube",
+   "id": "AKP-ez2k1jI",
+   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
+   "source": "Colts",
+   "seconds": 54,
    "uploaded": "2026-11"
   },
   {
@@ -46,22 +62,6 @@
    "title": "Shaboozey - \"Let 'Em Know\" | HYPE | Atlanta Falcons",
    "source": "Falcons",
    "seconds": 65,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "K5xNiaX4ZCA",
-   "title": "Week 4 Trailer: Ravens vs. Titans at The Bank | Baltimore Ravens",
-   "source": "Ravens",
-   "seconds": 100,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "s1gZBVxrrvc",
-   "title": "2026 Chiefs Season Hype Video",
-   "source": "Chiefs",
-   "seconds": 75,
    "uploaded": "2026-10"
   },
   {
@@ -114,10 +114,18 @@
   },
   {
    "type": "youtube",
-   "id": "Ue3TIowkHMc",
-   "title": "MINDSET 😤 | Kansas City Chiefs 2026 Preseason HYPE Video 🔥",
+   "id": "s1gZBVxrrvc",
+   "title": "2026 Chiefs Season Hype Video",
    "source": "Chiefs",
-   "seconds": 67,
+   "seconds": 75,
+   "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
+   "id": "aChK-tugNBQ",
+   "title": "Rams vs. 49ers: Melbourne, You're In For A Treat | Game Trailer",
+   "source": "Rams",
+   "seconds": 81,
    "uploaded": "2026-09"
   },
   {
@@ -178,10 +186,10 @@
   },
   {
    "type": "youtube",
-   "id": "wz_FtmyceUg",
-   "title": "Where Else Would You Rather Be? | Buffalo Bills 2025 Playoff Hype Video",
-   "source": "Bills",
-   "seconds": 136,
+   "id": "XHejZ8pBKyI",
+   "title": "Sound the Drum | Panthers Wild Card Trailer ft. Stephen Curry",
+   "source": "Panthers",
+   "seconds": 99,
    "uploaded": "2026-01"
   },
   {
@@ -202,18 +210,18 @@
   },
   {
    "type": "youtube",
-   "id": "BSkiDbY6XYc",
-   "title": "Playoff trailer | Packers 2025 postseason",
-   "source": "Packers",
-   "seconds": 58,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
    "id": "P2RfuapthN8",
    "title": "J.J. Watt's EPIC playoff message to H-Town 🔥 | Texans Hype",
    "source": "Texans",
    "seconds": 138,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
+   "id": "x3GuCtK1yG8",
+   "title": "Chiefs vs Titans Week 16 | Hype Video",
+   "source": "Titans",
+   "seconds": 33,
    "uploaded": "2026-01"
   },
   {
@@ -234,18 +242,18 @@
   },
   {
    "type": "youtube",
-   "id": "THohdR9TUr0",
-   "title": "Not Done Yet. | Los Angeles Rams 2024 Playoff Trailer",
-   "source": "Rams",
-   "seconds": 113,
+   "id": "eskllONh3pA",
+   "title": "NOISE 🗣️ 2025 Home HYPE Video | Kansas City Chiefs 🔴🟡",
+   "source": "Chiefs",
+   "seconds": 83,
    "uploaded": "2025-12"
   },
   {
    "type": "youtube",
-   "id": "uGQcYEDQoe8",
-   "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
-   "source": "Buccaneers",
-   "seconds": 119,
+   "id": "THohdR9TUr0",
+   "title": "Not Done Yet. | Los Angeles Rams 2024 Playoff Trailer",
+   "source": "Rams",
+   "seconds": 113,
    "uploaded": "2025-12"
   },
   {
@@ -258,10 +266,18 @@
   },
   {
    "type": "youtube",
-   "id": "dj2WhkyGZNw",
-   "title": "Rams vs. Titans Week 2 | Hype Video",
+   "id": "uGQcYEDQoe8",
+   "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
+   "source": "Buccaneers",
+   "seconds": 119,
+   "uploaded": "2025-12"
+  },
+  {
+   "type": "youtube",
+   "id": "Opam9vbrGlg",
+   "title": "Seahawks vs Titans Week 12 | Hype Video",
    "source": "Titans",
-   "seconds": 47,
+   "seconds": 25,
    "uploaded": "2025-12"
   },
   {
@@ -370,14 +386,6 @@
   },
   {
    "type": "youtube",
-   "id": "weerRdCbCVo",
-   "title": "This Is What It Feels Like To Bring It Home | Super Bowl LVI Hype Video",
-   "source": "Rams",
-   "seconds": 61,
-   "uploaded": "2022-12"
-  },
-  {
-   "type": "youtube",
    "id": "9ZAUG2U5ZzQ",
    "title": "WEEK 9 HYPE TAPE: MIAMI DOLPHINS AT CHICAGO BEARS",
    "source": "Dolphins",
@@ -415,23 +423,7 @@
    "source": "Browns",
    "seconds": 45,
    "uploaded": "2021-12"
-  },
-  {
-   "type": "youtube",
-   "id": "N-z9XYvekIk",
-   "title": "Tennessee Titans at Seattle Seahawks | Hype Videos",
-   "source": "Titans",
-   "seconds": 59,
-   "uploaded": "2021-12"
-  },
-  {
-   "type": "youtube",
-   "id": "5FLvLJ5iC80",
-   "title": "BACK IN BLACK || Carolina Panthers NFL Hype Video",
-   "source": "Panthers",
-   "seconds": 71,
-   "uploaded": "2020-12"
   }
  ],
- "updated": "2026-12-14T01:04:46Z"
+ "updated": "2026-12-15T06:46:56Z"
 }
