@@ -1,0 +1,52 @@
+{
+ "reasons": [
+  "Window finished: Monday 8:15 PM ET game (1 final)",
+  "Box scores updated: player results and the paper test can be graded",
+  "Trevor Lawrence: ACTIVE \u2192 QUESTIONABLE (Concussion)",
+  "Bhayshul Tuten: QUESTIONABLE \u2192 ACTIVE (Ankle)",
+  "Deommodore Lenoir: no report \u2192 QUESTIONABLE (Knee - MCL)",
+  "Karl Brooks: QUESTIONABLE \u2192 DOUBTFUL (Knee)",
+  "Upton Stout: ACTIVE \u2192 QUESTIONABLE (Shoulder)",
+  "Deebo Samuel Sr.: ACTIVE \u2192 QUESTIONABLE (Shoulder)",
+  "Mike Evans: ACTIVE \u2192 QUESTIONABLE (Achilles)",
+  "Sauce Gardner: QUESTIONABLE \u2192 OUT (Neck)",
+  "Cam Lewis: QUESTIONABLE \u2192 DOUBTFUL (Ankle)",
+  "Brandon Cisse: QUESTIONABLE \u2192 DOUBTFUL (Ankle)"
+ ],
+ "game_ids": [
+  "2026_14_ATL_CLE",
+  "2026_14_BUF_GB",
+  "2026_14_CHI_MIA",
+  "2026_14_DEN_NYJ",
+  "2026_14_IND_PHI",
+  "2026_14_LAC_LV",
+  "2026_14_LA_SF",
+  "2026_14_MIN_NE",
+  "2026_14_NO_CAR",
+  "2026_14_NYG_SEA",
+  "2026_14_PIT_JAX"
+ ],
+ "event_ids": [
+  "ev_1797313395_69aca666",
+  "ev_1797313395_af442d4f",
+  "ev_1797313395_70fadd95",
+  "ev_1797313395_39957aff",
+  "ev_1797313395_9662b989",
+  "ev_1797313395_dc4b7a60",
+  "ev_1797313395_ea078c48",
+  "ev_1797313395_5c3a5ee8",
+  "ev_1797313395_dd2bcad5",
+  "ev_1797313395_d1fbb108",
+  "ev_1797313395_fbf4bae5",
+  "ev_1797313395_554c4898",
+  "ev_1797313395_cc3d419e",
+  "ev_1797313395_83de8caf",
+  "ev_1797313395_450a818b",
+  "ev_1797313395_a6703b13",
+  "ev_1797313395_c5537010",
+  "ev_1797313395_a9917879",
+  "ev_1797313395_84a742e2",
+  "ev_1797313395_bb6142f6"
+ ],
+ "requested_at": "2026-12-15T05:43:16Z"
+}

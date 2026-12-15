@@ -2490,3 +2490,7 @@
 {"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-14T04:15:38Z"}
 {"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-14T08:19:12Z"}
 {"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-14T13:33:15Z"}
+{"kind":"impossible_transition","detail":"00-0040065: IR -> ACTIVE","player_id":"00-0040065","source":"espn","system_received_at":"2026-12-15T05:43:15Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-15T05:43:15Z"}
+{"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-15T05:43:15Z"}
+{"kind":"team_mismatch","detail":"00-0039071: report says MIA, roster says CHI","player_id":"00-0039071","source":"espn","system_received_at":"2026-12-15T05:43:15Z"}
