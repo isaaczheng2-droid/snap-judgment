@@ -1,0 +1,44 @@
+{
+ "reasons": [
+  "Bucky Irving: ACTIVE \u2192 QUESTIONABLE (Ankle)",
+  "Javonte Williams: QUESTIONABLE \u2192 ACTIVE",
+  "Rachaad White: ACTIVE \u2192 QUESTIONABLE (Illness)",
+  "Isaiah McGuire: no report \u2192 QUESTIONABLE (Finger)",
+  "Myles Garrett: ACTIVE \u2192 QUESTIONABLE (Knee)",
+  "Tony Pollard: ACTIVE \u2192 QUESTIONABLE (Ankle)",
+  "John Franklin-Myers: ACTIVE \u2192 QUESTIONABLE (Back)",
+  "C.J. Henderson: no report \u2192 QUESTIONABLE (Knee)",
+  "Brandon Dorlus: no report \u2192 QUESTIONABLE (Illness)",
+  "Gervon Dexter Sr.: ACTIVE \u2192 QUESTIONABLE (Knee)",
+  "Derrick Brown: no report \u2192 QUESTIONABLE (Calf)",
+  "Maliek Collins: no report \u2192 QUESTIONABLE (Elbow)"
+ ],
+ "game_ids": [
+  "2026_15_ATL_WAS",
+  "2026_15_CIN_CAR",
+  "2026_15_CLE_NYG",
+  "2026_15_DAL_LA",
+  "2026_15_IND_TEN",
+  "2026_15_MIA_GB",
+  "2026_15_NO_TB",
+  "2026_15_SEA_PHI"
+ ],
+ "event_ids": [
+  "ev_1797458231_e9ffe81e",
+  "ev_1797458231_3feff374",
+  "ev_1797458231_986b93f8",
+  "ev_1797458231_8de25412",
+  "ev_1797458231_7fd1d225",
+  "ev_1797458231_c5bd86be",
+  "ev_1797458231_9d00be64",
+  "ev_1797458231_3f7be736",
+  "ev_1797458231_00126ef9",
+  "ev_1797458231_7b7dff99",
+  "ev_1797458231_bf4bd35e",
+  "ev_1797458231_72551ba7",
+  "ev_1797458231_03019fc6",
+  "ev_1797458231_e637fc42",
+  "ev_1797458231_2dde9fa3"
+ ],
+ "requested_at": "2026-12-16T21:57:12Z"
+}

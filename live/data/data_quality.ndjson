@@ -2506,3 +2506,7 @@
 {"kind":"team_mismatch","detail":"00-0036981: report says HOU, roster says NE","player_id":"00-0036981","source":"espn","system_received_at":"2026-12-16T12:54:46Z"}
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-16T12:54:46Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-16T12:54:46Z"}
+{"kind":"team_mismatch","detail":"00-0041079: report says TEN, roster says TB","player_id":"00-0041079","source":"espn","system_received_at":"2026-12-16T21:57:11Z"}
+{"kind":"team_mismatch","detail":"00-0036981: report says HOU, roster says NE","player_id":"00-0036981","source":"espn","system_received_at":"2026-12-16T21:57:11Z"}
+{"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-16T21:57:11Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-16T21:57:11Z"}
