@@ -2,6 +2,14 @@
  "items": [
   {
    "type": "youtube",
+   "id": "UIXa-BpNp44",
+   "title": "Trailer: Packers vs. Bills",
+   "source": "Packers",
+   "seconds": 46,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
    "id": "Zta16s_ANAE",
    "title": "Week 14 Game Trailer | Indianapolis Colts vs. Philadelphia Eagles",
    "source": "Colts",
@@ -22,14 +30,6 @@
    "title": "Buffalo Bills vs Minnesota Vikings OFFICIAL Hype Video! | NFL Week 9 Monday Night Football Trailer",
    "source": "Bills",
    "seconds": 84,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "xh0Zh4Ve-Ng",
-   "title": "Trailer: Packers vs. Cowboys",
-   "source": "Packers",
-   "seconds": 75,
    "uploaded": "2026-11"
   },
   {
@@ -106,6 +106,14 @@
   },
   {
    "type": "youtube",
+   "id": "OT05-kPXi78",
+   "title": "2026 Texans Season Hype Video | ONE CITY. ONE FAMILY. ONE SWARM.",
+   "source": "Texans",
+   "seconds": 121,
+   "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
    "id": "pP6hgP5k_gs",
    "title": "Still About Us. #CLEvsJAX Hype Video | Jacksonville Jaguars",
    "source": "Jaguars",
@@ -118,14 +126,6 @@
    "title": "2026 Chiefs Season Hype Video",
    "source": "Chiefs",
    "seconds": 75,
-   "uploaded": "2026-09"
-  },
-  {
-   "type": "youtube",
-   "id": "aChK-tugNBQ",
-   "title": "Rams vs. 49ers: Melbourne, You're In For A Treat | Game Trailer",
-   "source": "Rams",
-   "seconds": 81,
    "uploaded": "2026-09"
   },
   {
@@ -162,19 +162,19 @@
   },
   {
    "type": "youtube",
+   "id": "3_IQxSdEajc",
+   "title": "Iron's Hot, Time To Strike | Washington Commanders 2026 Season Trailer | NFL",
+   "source": "Commanders",
+   "seconds": 123,
+   "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
    "id": "gsx5OLZhoQ0",
    "title": "Building A Monster | Dallas Cowboys 2026 Hype Video",
    "source": "Cowboys",
    "seconds": 144,
    "uploaded": "2026-03"
-  },
-  {
-   "type": "youtube",
-   "id": "-RXstH6NjhA",
-   "title": "The Broncos’ 2025 AFC Championship Game hype video narrated by Peyton Manning | Climb Higher",
-   "source": "Broncos",
-   "seconds": 74,
-   "uploaded": "2026-02"
   },
   {
    "type": "youtube",
@@ -210,6 +210,14 @@
   },
   {
    "type": "youtube",
+   "id": "BSkiDbY6XYc",
+   "title": "Playoff trailer | Packers 2025 postseason",
+   "source": "Packers",
+   "seconds": 58,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
    "id": "P2RfuapthN8",
    "title": "J.J. Watt's EPIC playoff message to H-Town 🔥 | Texans Hype",
    "source": "Texans",
@@ -218,26 +226,10 @@
   },
   {
    "type": "youtube",
-   "id": "x3GuCtK1yG8",
-   "title": "Chiefs vs Titans Week 16 | Hype Video",
-   "source": "Titans",
-   "seconds": 33,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
-   "id": "M8I3QnmQook",
-   "title": "Welcome back | Packers 2025 season trailer",
-   "source": "Packers",
-   "seconds": 93,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "EpPnNNxEDD0",
-   "title": "IF THEY AIN'T WITH HOUSTON... 👀 | Lecrae's EPIC playoff hype",
-   "source": "Texans",
-   "seconds": 132,
+   "id": "l0xd523i4qQ",
+   "title": "The Climb Continues: The Denver Broncos’ 2024 playoff hype video",
+   "source": "Broncos",
+   "seconds": 64,
    "uploaded": "2025-12"
   },
   {
@@ -258,10 +250,10 @@
   },
   {
    "type": "youtube",
-   "id": "Y6l6SEqzELY",
-   "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
-   "source": "Buccaneers",
-   "seconds": 60,
+   "id": "IvJX0jczYD0",
+   "title": "2025 Eagles Hype Video",
+   "source": "Eagles",
+   "seconds": 344,
    "uploaded": "2025-12"
   },
   {
@@ -270,6 +262,14 @@
    "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
    "source": "Buccaneers",
    "seconds": 119,
+   "uploaded": "2025-12"
+  },
+  {
+   "type": "youtube",
+   "id": "Y6l6SEqzELY",
+   "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
+   "source": "Buccaneers",
+   "seconds": 60,
    "uploaded": "2025-12"
   },
   {
@@ -286,14 +286,6 @@
    "title": "Find a Way | Commanders vs. Lions Trailer | NFL Divisional Round",
    "source": "Commanders",
    "seconds": 88,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "PyLE5d7r8Uo",
-   "title": "Anybody. Anywhere. Anytime. | Washington Commanders 2024 Playoffs Trailer | NFL",
-   "source": "Commanders",
-   "seconds": 101,
    "uploaded": "2025-12"
   },
   {
@@ -354,14 +346,6 @@
   },
   {
    "type": "youtube",
-   "id": "XzUs-o2SvFg",
-   "title": "HYPE VIDEO 🔥 Philadelphia Eagles vs NY Giants NFL Playoffs",
-   "source": "Eagles",
-   "seconds": 97,
-   "uploaded": "2023-12"
-  },
-  {
-   "type": "youtube",
    "id": "GaB0_u2r96M",
    "title": "Game Trailer: Arizona Cardinals vs. New England Patriots | Week 14",
    "source": "Cardinals",
@@ -382,6 +366,14 @@
    "title": "Are You Afraid of the Dark? | Week 8 Hype Video",
    "source": "Bengals",
    "seconds": 82,
+   "uploaded": "2022-12"
+  },
+  {
+   "type": "youtube",
+   "id": "weerRdCbCVo",
+   "title": "This Is What It Feels Like To Bring It Home | Super Bowl LVI Hype Video",
+   "source": "Rams",
+   "seconds": 61,
    "uploaded": "2022-12"
   },
   {
@@ -423,7 +415,15 @@
    "source": "Browns",
    "seconds": 45,
    "uploaded": "2021-12"
+  },
+  {
+   "type": "youtube",
+   "id": "N-z9XYvekIk",
+   "title": "Tennessee Titans at Seattle Seahawks | Hype Videos",
+   "source": "Titans",
+   "seconds": 59,
+   "uploaded": "2021-12"
   }
  ],
- "updated": "2026-12-15T06:46:56Z"
+ "updated": "2026-12-16T04:24:27Z"
 }
