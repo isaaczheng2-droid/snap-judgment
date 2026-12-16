@@ -60710,3 +60710,38 @@
 {"event_id":"ev_1797385018_e4b82cdb","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_15_JAX_HOU","player_id":"00-0039857","team_id":"HOU","severity":"LOW","previous_value":"QUESTIONABLE","new_value":"OUT","detail":"Blake Fisher: QUESTIONABLE \u2192 OUT (Hamstring)","source":"espn","occurred_at":"2026-12-15T01:49:00Z","received_at":"2026-12-16T01:36:58Z","processed":false,"prediction_recalculated":false,"impact_tier":"LOW","impact_reasons":["depth rank 3"],"player_name":"Blake Fisher","system_received_at":"2026-12-16T01:36:58Z"}
 {"event_id":"ev_1797385018_1bbff8c3","event_type":"RETURN_DATE_CHANGE","game_id":"2026_15_JAX_HOU","player_id":"00-0039857","team_id":"HOU","severity":"LOW","previous_value":"2026-12-20","new_value":"2027-02-15","detail":"Blake Fisher: estimated return 2026-12-20 \u2192 2027-02-15","source":"espn","occurred_at":"2026-12-15T01:49:00Z","received_at":"2026-12-16T01:36:58Z","processed":false,"prediction_recalculated":false,"player_name":"Blake Fisher","system_received_at":"2026-12-16T01:36:58Z"}
 {"event_id":"ev_1797385018_654b1daa","event_type":"RETURN_DATE_CHANGE","game_id":"2026_15_DET_MIN","player_id":"00-0035249","team_id":"MIN","severity":"LOW","previous_value":"2027-01-17","new_value":"2027-01-16","detail":"Josh Oliver: estimated return 2027-01-17 \u2192 2027-01-16","source":"espn","occurred_at":"2026-12-11T22:07:00Z","received_at":"2026-12-16T01:36:58Z","processed":false,"prediction_recalculated":false,"player_name":"Josh Oliver","system_received_at":"2026-12-16T01:36:58Z"}
+{"event_id":"ev_1797385018_5f89d47f","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_9ca22f0a","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_1ea6d2e0","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_6000aace","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_41d714f6","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_639f460f","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_1d74b189","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_6ef06f66","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_de6f92fb","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_afca5389","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_5cafb10f","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_80cad7db","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_31e10b09","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_3e58ea1a","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_44229ee9","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_59f39edc","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_06ae7a05","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_e4b82cdb","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_1bbff8c3","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_35a6de30","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_79fe6c01","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_76a6bb05","marker":true,"processed":true,"prediction_recalculated":true,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_1b4146c7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_0a1e7ed8","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_c7fb8d2d","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_daa75f0d","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_9b5f57e0","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_903e6aef","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_e52f45c6","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_922972ab","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_e7712d4f","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_a842eb86","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_48ca62e5","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_9f2aa524","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
+{"event_id":"ev_1797385018_654b1daa","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-16T01:46:46Z"}
