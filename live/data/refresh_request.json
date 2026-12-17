@@ -1,0 +1,19 @@
+{
+ "reasons": [
+  "Kamari Lassiter: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Byron Young: ACTIVE \u2192 UNKNOWN (Knee)",
+  "ARI QB: Carson Beck \u2192 Kedon Slovis as the starter",
+  "DET RT: Larry Borom \u2192 Chris Hubbard as the starter"
+ ],
+ "game_ids": [
+  "2026_15_JAX_HOU",
+  "2026_15_SEA_PHI"
+ ],
+ "event_ids": [
+  "ev_1797503824_a33a629b",
+  "ev_1797503824_791d9367",
+  "ev_1797503824_e120ade9",
+  "ev_1797503824_1fc9611d"
+ ],
+ "requested_at": "2026-12-17T10:37:06Z"
+}
