@@ -62408,3 +62408,16 @@
 {"event_id":"ev_1797604043_97f7016e","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_15_CHI_BUF","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":0.166,"new_value":0.0,"detail":"Snow forecast 0.166 in \u2192 0.0 in","source":"openmeteo","occurred_at":"2026-12-18T14:27:23Z","received_at":"2026-12-18T14:27:23Z","processed":false,"prediction_recalculated":false,"field":"snowfall","system_received_at":"2026-12-18T14:27:29Z"}
 {"event_id":"ev_1797604044_9e73f1f1","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_15_MIA_GB","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":"MODERATE","new_value":"LOW","detail":"Weather impact MODERATE \u2192 LOW (improving)","source":"openmeteo","occurred_at":"2026-12-18T14:27:24Z","received_at":"2026-12-18T14:27:24Z","processed":false,"prediction_recalculated":false,"field":"impact","system_received_at":"2026-12-18T14:27:29Z"}
 {"event_id":"ev_1797604045_4f9b7c31","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_15_JAX_HOU","player_id":null,"team_id":null,"severity":"HIGH","previous_value":"LOW","new_value":"HIGH","detail":"Weather impact LOW \u2192 HIGH (worsening)","source":"openmeteo","occurred_at":"2026-12-18T14:27:25Z","received_at":"2026-12-18T14:27:25Z","processed":false,"prediction_recalculated":false,"field":"impact","system_received_at":"2026-12-18T14:27:29Z"}
+{"event_id":"ev_1797604041_cd0b0950","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_b69a1f5e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_7af98802","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604043_97f7016e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604044_9e73f1f1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_09a41346","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_3816738e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604045_4f9b7c31","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_8d2bf4d9","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_afcf059c","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_e4b5ae66","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_f3778713","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
+{"event_id":"ev_1797604041_120139ff","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-18T14:33:26Z"}
