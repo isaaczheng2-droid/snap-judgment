@@ -1,0 +1,45 @@
+{
+ "reasons": [
+  "Karl Brooks: OUT \u2192 IR (Knee)",
+  "Devontez Walker: OUT \u2192 IR (Knee)",
+  "Nick Mullens: ACTIVE \u2192 INACTIVE",
+  "Chase Lundt: ACTIVE \u2192 INACTIVE",
+  "Deven Eastern: ACTIVE \u2192 INACTIVE",
+  "Bobby Hart: no report \u2192 INACTIVE",
+  "Cole Payton: no report \u2192 INACTIVE",
+  "Ajani Cornelius: ACTIVE \u2192 INACTIVE",
+  "Rhamondre Stevenson: QUESTIONABLE \u2192 ACTIVE (Knee)",
+  "DeAndre Carter: QUESTIONABLE \u2192 OUT (Abdomen)",
+  "Kamari Lassiter: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Charvarius Ward: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)"
+ ],
+ "game_ids": [
+  "2026_15_BAL_PIT",
+  "2026_15_DET_MIN",
+  "2026_15_IND_TEN",
+  "2026_15_JAX_HOU",
+  "2026_15_MIA_GB",
+  "2026_15_NE_KC",
+  "2026_15_SEA_PHI",
+  "2026_15_SF_LAC"
+ ],
+ "event_ids": [
+  "ev_1797719746_eede9e17",
+  "ev_1797719746_32cf25ac",
+  "ev_1797719746_93a5763a",
+  "ev_1797719746_44f038cf",
+  "ev_1797719746_8bfdfb12",
+  "ev_1797719746_fd9918a4",
+  "ev_1797719746_ab19e0b3",
+  "ev_1797719746_ad65f5da",
+  "ev_1797719746_05e1bc05",
+  "ev_1797719746_d4be2ca2",
+  "ev_1797719746_25c35591",
+  "ev_1797719746_189c8224",
+  "ev_1797719746_3e6c138d",
+  "ev_1797719746_a5874508",
+  "ev_1797719746_634b2081",
+  "ev_1797719746_c4fffce3"
+ ],
+ "requested_at": "2026-12-19T22:35:56Z"
+}
