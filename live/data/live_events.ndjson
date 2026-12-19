@@ -62801,3 +62801,29 @@
 {"event_id":"ev_1797648216_1a37c7b2","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_15_IND_TEN","player_id":"00-0040190","team_id":"TEN","severity":"LOW","previous_value":"IR","new_value":"UNKNOWN","detail":"Jackson Slater: IR \u2192 UNKNOWN (Foot)","source":"nflverse:injuries","occurred_at":"2026-12-19T02:43:36Z","received_at":"2026-12-19T02:43:36Z","processed":false,"prediction_recalculated":false,"impact_tier":"LOW","impact_reasons":["depth rank 4"],"player_name":"Jackson Slater","system_received_at":"2026-12-19T02:43:38Z"}
 {"event_id":"ev_1797648217_aeabb66b","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_15_CHI_BUF","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":1.102,"new_value":0.11,"detail":"Snow forecast 1.102 in \u2192 0.11 in","source":"openmeteo","occurred_at":"2026-12-19T02:43:37Z","received_at":"2026-12-19T02:43:37Z","processed":false,"prediction_recalculated":false,"field":"snowfall","system_received_at":"2026-12-19T02:43:38Z"}
 {"event_id":"ev_1797648217_c79e4852","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_15_CHI_BUF","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":"HIGH","new_value":"MODERATE","detail":"Weather impact HIGH \u2192 MODERATE (improving)","source":"openmeteo","occurred_at":"2026-12-19T02:43:37Z","received_at":"2026-12-19T02:43:37Z","processed":false,"prediction_recalculated":false,"field":"impact","system_received_at":"2026-12-19T02:43:38Z"}
+{"event_id":"ev_1797648216_ba36fed8","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_1bdc74bf","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_dba5579b","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_fff98273","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_ca3b38ad","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_7db697b4","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_55865024","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_6ab1e098","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_e8b56b4b","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648217_aeabb66b","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648217_c79e4852","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_75b29fa6","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_841707b1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_76388a68","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_c527e325","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_6d3f1f9a","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_1a37c7b2","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_4e8d311d","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_74bfeda3","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_6b1cb2d1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_f851bc5c","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_0f205548","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_64edd30b","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_1b9602a1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_93872ab9","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
+{"event_id":"ev_1797648216_f45d1b0e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-19T02:50:42Z"}
