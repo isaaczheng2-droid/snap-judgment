@@ -1,0 +1,26 @@
+{
+ "reasons": [
+  "Kamari Lassiter: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Charvarius Ward: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Christian Darrisaw: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "DeVonta Smith: ACTIVE \u2192 UNKNOWN (Glute)",
+  "Byron Young: ACTIVE \u2192 UNKNOWN (Knee)",
+  "Upton Stout: ACTIVE \u2192 UNKNOWN (Shoulder)"
+ ],
+ "game_ids": [
+  "2026_15_DET_MIN",
+  "2026_15_IND_TEN",
+  "2026_15_JAX_HOU",
+  "2026_15_SEA_PHI",
+  "2026_15_SF_LAC"
+ ],
+ "event_ids": [
+  "ev_1797669638_517abcb7",
+  "ev_1797669638_7023d69e",
+  "ev_1797669638_b015a68e",
+  "ev_1797669638_fed8a3a2",
+  "ev_1797669638_c4242a28",
+  "ev_1797669638_4d19aef6"
+ ],
+ "requested_at": "2026-12-19T08:40:46Z"
+}
