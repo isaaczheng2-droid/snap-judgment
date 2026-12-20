@@ -1,0 +1,43 @@
+{
+ "reasons": [
+  "Window finished: Saturday 5:00 PM ET game (1 final)",
+  "Kyler Gordon: ACTIVE \u2192 OUT (Hamstring)",
+  "Saquon Barkley: ACTIVE \u2192 QUESTIONABLE (Shoulder)",
+  "Zach Charbonnet: ACTIVE \u2192 QUESTIONABLE (Concussion)",
+  "Joe Milton III: ACTIVE \u2192 QUESTIONABLE (Ankle)",
+  "Salvon Ahmed: ACTIVE \u2192 INACTIVE",
+  "Case Keenum: ACTIVE \u2192 INACTIVE",
+  "T.J. Sanders: ACTIVE \u2192 INACTIVE (Shoulder)",
+  "Jalon Kilgore: ACTIVE \u2192 INACTIVE",
+  "Skyler Bell: ACTIVE \u2192 INACTIVE",
+  "Jude Bowry: ACTIVE \u2192 INACTIVE",
+  "Jordan van den Berg: no report \u2192 INACTIVE"
+ ],
+ "game_ids": [
+  "2026_15_CHI_BUF",
+  "2026_15_DET_MIN",
+  "2026_15_IND_TEN",
+  "2026_15_JAX_HOU",
+  "2026_15_SEA_PHI",
+  "2026_15_SF_LAC"
+ ],
+ "event_ids": [
+  "ev_1797730125_c08d6752",
+  "ev_1797730125_2f0c9b5b",
+  "ev_1797730125_ded2e755",
+  "ev_1797730125_7dbb0086",
+  "ev_1797730125_6f1fcbf9",
+  "ev_1797730125_5078281b",
+  "ev_1797730125_e8d4fa56",
+  "ev_1797730125_7972d5f0",
+  "ev_1797730125_3e5cf0d1",
+  "ev_1797730125_fb94df2c",
+  "ev_1797730125_542db458",
+  "ev_1797730125_dda022a7",
+  "ev_1797730125_1fe50887",
+  "ev_1797730125_bd5d51f0",
+  "ev_1797730125_d36482a7",
+  "ev_1797730125_f444fe04"
+ ],
+ "requested_at": "2026-12-20T01:28:53Z"
+}
