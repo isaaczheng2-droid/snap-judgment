@@ -2,6 +2,14 @@
  "items": [
   {
    "type": "youtube",
+   "id": "wsel29PrWUo",
+   "title": "Into the Bills-Verse | Bills vs Bears Official Trailer",
+   "source": "Bills",
+   "seconds": 84,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
    "id": "QBN7gUlIuZo",
    "title": "Bears-Bills hype trailer | Bears Buzz | Chicago Bears",
    "source": "Bears",
@@ -34,14 +42,6 @@
   },
   {
    "type": "youtube",
-   "id": "9vLBT9vk0qA",
-   "title": "Week 11 Game Trailer | Colts at Texans",
-   "source": "Colts",
-   "seconds": 57,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
    "id": "bBOMaQb913Q",
    "title": "#INDvsJAX Rivalries Hype Video | Jacksonville Jaguars",
    "source": "Jaguars",
@@ -58,10 +58,18 @@
   },
   {
    "type": "youtube",
-   "id": "Iumv8hVy_uE",
-   "title": "Shaboozey - \"Let 'Em Know\" | HYPE | Atlanta Falcons",
+   "id": "UMHBj1NfZl4",
+   "title": "\"Remind Them.\" | HYPE | Atlanta Falcons",
    "source": "Falcons",
-   "seconds": 65,
+   "seconds": 64,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "AKP-ez2k1jI",
+   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
+   "source": "Colts",
+   "seconds": 54,
    "uploaded": "2026-10"
   },
   {
@@ -70,22 +78,6 @@
    "title": "The Perfect Storm. | Week 1 Game Day Trailer",
    "source": "Cardinals",
    "seconds": 56,
-   "uploaded": "2026-09"
-  },
-  {
-   "type": "youtube",
-   "id": "CXVvfw9vooA",
-   "title": "Back at Home | HYPE | Atlanta Falcons",
-   "source": "Falcons",
-   "seconds": 54,
-   "uploaded": "2026-09"
-  },
-  {
-   "type": "youtube",
-   "id": "5FUYpeuUsm0",
-   "title": "2026 Buffalo Bills Season Hype Video With Ryan Fitzpatrick and Josh Allen!",
-   "source": "Bills",
-   "seconds": 141,
    "uploaded": "2026-09"
   },
   {
@@ -142,6 +134,14 @@
    "title": "Philadelphia Eagles 2026 Season Hype Video",
    "source": "Eagles",
    "seconds": 102,
+   "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
+   "id": "DmrHw_aolMA",
+   "title": "Run It Forward | Seattle Seahawks 2026 Season Trailer",
+   "source": "Seahawks",
+   "seconds": 79,
    "uploaded": "2026-09"
   },
   {
@@ -210,19 +210,11 @@
   },
   {
    "type": "youtube",
-   "id": "P2RfuapthN8",
-   "title": "J.J. Watt's EPIC playoff message to H-Town 🔥 | Texans Hype",
-   "source": "Texans",
-   "seconds": 138,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
-   "id": "x3GuCtK1yG8",
-   "title": "Chiefs vs Titans Week 16 | Hype Video",
-   "source": "Titans",
-   "seconds": 33,
-   "uploaded": "2026-01"
+   "id": "tMCMrft1pCY",
+   "title": "Atlanta Falcons x JID 'Glory' | 2025 Season Kickoff Hype ft. Michael Vick",
+   "source": "Falcons",
+   "seconds": 130,
+   "uploaded": "2025-12"
   },
   {
    "type": "youtube",
@@ -266,6 +258,14 @@
   },
   {
    "type": "youtube",
+   "id": "dj2WhkyGZNw",
+   "title": "Rams vs. Titans Week 2 | Hype Video",
+   "source": "Titans",
+   "seconds": 47,
+   "uploaded": "2025-12"
+  },
+  {
+   "type": "youtube",
    "id": "WHIqZhL0apI",
    "title": "Find a Way | Commanders vs. Lions Trailer | NFL Divisional Round",
    "source": "Commanders",
@@ -286,6 +286,14 @@
    "title": "Detroit Lions Week 18 Hype Video | Ford Field scoreboard version",
    "source": "Lions",
    "seconds": 83,
+   "uploaded": "2024-12"
+  },
+  {
+   "type": "youtube",
+   "id": "nDHVm6qxSsI",
+   "title": "H-Town READY for playoffs 🔥 | Texans Hype",
+   "source": "Texans",
+   "seconds": 120,
    "uploaded": "2024-12"
   },
   {
@@ -318,14 +326,6 @@
    "title": "WEEK 17 HYPE TAPE | DOLPHINS AT PATRIOTS",
    "source": "Dolphins",
    "seconds": 71,
-   "uploaded": "2023-12"
-  },
-  {
-   "type": "youtube",
-   "id": "IMAGtvbMMPE",
-   "title": "Minnesota Vikings 2022 Winter Whiteout Hype Video",
-   "source": "Vikings",
-   "seconds": 56,
    "uploaded": "2023-12"
   },
   {
@@ -378,10 +378,10 @@
   },
   {
    "type": "youtube",
-   "id": "galaAZ4Eqho",
-   "title": "Bryant Young Narrates 49ers Playoff Hype Video | 49ers",
-   "source": "49ers",
-   "seconds": 87,
+   "id": "IMAGtvbMMPE",
+   "title": "Minnesota Vikings 2022 Winter Whiteout Hype Video",
+   "source": "Vikings",
+   "seconds": 56,
    "uploaded": "2022-12"
   },
   {
@@ -402,10 +402,10 @@
   },
   {
    "type": "youtube",
-   "id": "75Wsv7IUAV0",
-   "title": "Browns vs. Bears Game Day Hype Video | Cleveland Browns",
+   "id": "w3EE68SDp9c",
+   "title": "Browns vs. Lions Game Day Hype Video | Cleveland Browns",
    "source": "Browns",
-   "seconds": 45,
+   "seconds": 42,
    "uploaded": "2021-12"
   },
   {
@@ -425,5 +425,5 @@
    "uploaded": "2020-12"
   }
  ],
- "updated": "2026-12-19T15:02:39Z"
+ "updated": "2026-12-20T15:19:36Z"
 }
