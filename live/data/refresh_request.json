@@ -1,0 +1,25 @@
+{
+ "reasons": [
+  "Window finished: Saturday 8:20 PM ET game (1 final)",
+  "Box scores updated: player results and the paper test can be graded",
+  "Kamari Lassiter: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Charvarius Ward: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Christian Darrisaw: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Upton Stout: ACTIVE \u2192 UNKNOWN (Shoulder)",
+  "MIA QB: Kyle McCord \u2192 Malik Willis as the starter"
+ ],
+ "game_ids": [
+  "2026_15_DET_MIN",
+  "2026_15_IND_TEN",
+  "2026_15_JAX_HOU",
+  "2026_15_SF_LAC"
+ ],
+ "event_ids": [
+  "ev_1797750497_d97ebd18",
+  "ev_1797750497_bbe9f92e",
+  "ev_1797750497_399d72c3",
+  "ev_1797750497_679d1f2a",
+  "ev_1797750497_0b349c3b"
+ ],
+ "requested_at": "2026-12-20T07:08:24Z"
+}
