@@ -1,0 +1,44 @@
+{
+ "reasons": [
+  "Window finished: Sunday 4:05 PM ET games (3 final)",
+  "Box scores updated: player results and the paper test can be graded",
+  "Maxx Crosby: QUESTIONABLE \u2192 ACTIVE",
+  "Max Brosmer: ACTIVE \u2192 INACTIVE",
+  "Keshawn Banks: no report \u2192 INACTIVE",
+  "Jeshaun Jones: no report \u2192 INACTIVE",
+  "Jakobe Thomas: ACTIVE \u2192 INACTIVE",
+  "Josh Ross: no report \u2192 INACTIVE",
+  "Kedon Slovis: OUT \u2192 QUESTIONABLE (Abdomen)",
+  "Gervon Dexter Sr.: ACTIVE \u2192 UNKNOWN (Knee)",
+  "Quinnen Williams: ACTIVE \u2192 UNKNOWN (Ribs)",
+  "Kamari Lassiter: ACTIVE \u2192 UNKNOWN (Wrist)"
+ ],
+ "game_ids": [
+  "2026_15_ATL_WAS",
+  "2026_15_DAL_LA",
+  "2026_15_DEN_LV",
+  "2026_15_DET_MIN",
+  "2026_15_IND_TEN",
+  "2026_15_JAX_HOU",
+  "2026_15_NYJ_ARI",
+  "2026_15_SF_LAC"
+ ],
+ "event_ids": [
+  "ev_1797821013_1b246102",
+  "ev_1797821013_654cb17f",
+  "ev_1797821013_8188ef21",
+  "ev_1797821013_4eded263",
+  "ev_1797821013_6885c8cf",
+  "ev_1797821013_79dcf6c0",
+  "ev_1797821013_48e6cb86",
+  "ev_1797821013_1c910b20",
+  "ev_1797821013_34e8b4a7",
+  "ev_1797821013_2ef56140",
+  "ev_1797821013_03e429f9",
+  "ev_1797821013_8891835a",
+  "ev_1797821013_301a77fd",
+  "ev_1797821013_80d94e93",
+  "ev_1797821013_d6d48d8c"
+ ],
+ "requested_at": "2026-12-21T02:43:35Z"
+}
