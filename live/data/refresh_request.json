@@ -1,0 +1,32 @@
+{
+ "reasons": [
+  "Box scores updated: player results and the paper test can be graded",
+  "Amon-Ra St. Brown: OUT \u2192 QUESTIONABLE (Ribs)",
+  "Gervon Dexter Sr.: ACTIVE \u2192 UNKNOWN (Knee)",
+  "Quinnen Williams: ACTIVE \u2192 UNKNOWN (Ribs)",
+  "Kamari Lassiter: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Charvarius Ward: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Anthony Gould: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Christian Darrisaw: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Upton Stout: ACTIVE \u2192 UNKNOWN (Shoulder)"
+ ],
+ "game_ids": [
+  "2026_15_ATL_WAS",
+  "2026_15_DAL_LA",
+  "2026_15_DET_MIN",
+  "2026_15_IND_TEN",
+  "2026_15_JAX_HOU",
+  "2026_15_SF_LAC"
+ ],
+ "event_ids": [
+  "ev_1797846366_9f2fa568",
+  "ev_1797846366_93c7cea4",
+  "ev_1797846366_54df6d19",
+  "ev_1797846366_9c432b05",
+  "ev_1797846366_f174d626",
+  "ev_1797846366_5ef61038",
+  "ev_1797846366_b84f2b57",
+  "ev_1797846366_72397a4b"
+ ],
+ "requested_at": "2026-12-21T09:46:07Z"
+}
