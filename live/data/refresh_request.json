@@ -1,0 +1,19 @@
+{
+ "reasons": [
+  "Lukas Van Ness: ACTIVE \u2192 QUESTIONABLE (Toe)",
+  "Christian Watson: ACTIVE \u2192 QUESTIONABLE (Quadriceps)",
+  "Cam Lewis: DOUBTFUL \u2192 QUESTIONABLE (Ankle)",
+  "Joe Burrow: ACTIVE \u2192 QUESTIONABLE (Undisclosed)"
+ ],
+ "game_ids": [
+  "2026_16_CIN_IND",
+  "2026_16_GB_CHI"
+ ],
+ "event_ids": [
+  "ev_1797978635_649986de",
+  "ev_1797978635_52a45ab3",
+  "ev_1797978635_d0e1eabf",
+  "ev_1797978635_bd2da095"
+ ],
+ "requested_at": "2026-12-22T22:32:32Z"
+}
