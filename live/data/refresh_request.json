@@ -1,0 +1,48 @@
+{
+ "reasons": [
+  "Paulson Adebo: no report \u2192 QUESTIONABLE (Shoulder)",
+  "Brandon Cisse: OUT \u2192 DOUBTFUL (Ankle)",
+  "Arden Key: OUT \u2192 QUESTIONABLE (Ankle)",
+  "Trevor Lawrence: OUT \u2192 QUESTIONABLE (Concussion)",
+  "DeAndre Carter: OUT \u2192 QUESTIONABLE (Abdomen)",
+  "Quinshon Judkins: OUT \u2192 QUESTIONABLE (Concussion)",
+  "Cam Lewis: OUT \u2192 DOUBTFUL (Ankle)",
+  "Charles Omenihu: OUT \u2192 QUESTIONABLE (Calf)",
+  "Bucky Irving: OUT \u2192 QUESTIONABLE (Personal)",
+  "Deommodore Lenoir: OUT \u2192 QUESTIONABLE (Knee - MCL)",
+  "Martin Emerson Jr.: OUT \u2192 QUESTIONABLE (Shin)",
+  "Barion Brown: OUT \u2192 DOUBTFUL (Knee)"
+ ],
+ "game_ids": [
+  "2026_16_ARI_NO",
+  "2026_16_CIN_IND",
+  "2026_16_CLE_BAL",
+  "2026_16_GB_CHI",
+  "2026_16_JAX_DAL",
+  "2026_16_LAC_MIA",
+  "2026_16_LA_SEA",
+  "2026_16_NYG_DET",
+  "2026_16_SF_KC",
+  "2026_16_TB_ATL",
+  "2026_16_WAS_MIN"
+ ],
+ "event_ids": [
+  "ev_1797959799_01604726",
+  "ev_1797959799_246b1944",
+  "ev_1797959799_668fe018",
+  "ev_1797959799_fe19312f",
+  "ev_1797959799_a8f9523c",
+  "ev_1797959799_f0b9fa7d",
+  "ev_1797959799_ad3779d3",
+  "ev_1797959799_87facfa2",
+  "ev_1797959799_0419d6ff",
+  "ev_1797959799_204ffd87",
+  "ev_1797959799_b6ad03ae",
+  "ev_1797959799_c6142de8",
+  "ev_1797959799_ca12529b",
+  "ev_1797959799_1342477b",
+  "ev_1797959799_d3ffdb07",
+  "ev_1797959799_974d782d"
+ ],
+ "requested_at": "2026-12-22T17:16:40Z"
+}
