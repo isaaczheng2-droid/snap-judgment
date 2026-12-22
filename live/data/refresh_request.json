@@ -1,0 +1,32 @@
+{
+ "reasons": [
+  "Gervon Dexter Sr.: ACTIVE \u2192 UNKNOWN (Knee)",
+  "Nnamdi Madubuike: ACTIVE \u2192 UNKNOWN (Hamstring)",
+  "Quinnen Williams: ACTIVE \u2192 UNKNOWN (Ribs)",
+  "Kamari Lassiter: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Charvarius Ward: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Anthony Gould: ACTIVE \u2192 UNKNOWN (Wrist)",
+  "Christian Darrisaw: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Upton Stout: ACTIVE \u2192 UNKNOWN (Shoulder)"
+ ],
+ "game_ids": [
+  "2026_15_ATL_WAS",
+  "2026_15_BAL_PIT",
+  "2026_15_DAL_LA",
+  "2026_15_DET_MIN",
+  "2026_15_IND_TEN",
+  "2026_15_JAX_HOU",
+  "2026_15_SF_LAC"
+ ],
+ "event_ids": [
+  "ev_1797908349_67d9ec45",
+  "ev_1797908349_5a7aba3e",
+  "ev_1797908349_362c2453",
+  "ev_1797908349_09f5021e",
+  "ev_1797908349_17fff88c",
+  "ev_1797908349_ec46cc7f",
+  "ev_1797908349_24cb69e6",
+  "ev_1797908349_555211a9"
+ ],
+ "requested_at": "2026-12-22T02:59:10Z"
+}
