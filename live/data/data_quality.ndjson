@@ -2549,3 +2549,4 @@
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-20T23:57:54Z"}
 {"kind":"unknown_player","detail":"Gabriel Rubio (PIT) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-21T02:43:33Z"}
 {"kind":"impossible_transition","detail":"00-0036374: IR -> ACTIVE","player_id":"00-0036374","source":"espn","system_received_at":"2026-12-22T01:54:13Z"}
+{"kind":"impossible_transition","detail":"00-0040243: IR -> ACTIVE","player_id":"00-0040243","source":"espn","system_received_at":"2026-12-23T23:33:24Z"}
