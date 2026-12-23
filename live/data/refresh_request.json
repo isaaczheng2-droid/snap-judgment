@@ -1,0 +1,21 @@
+{
+ "reasons": [
+  "Bucky Irving: QUESTIONABLE \u2192 DOUBTFUL (Personal)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)",
+  "PHI QB: Joe Milton III \u2192 Tanner McKee as the starter",
+  "PIT QB: Mason Rudolph \u2192 Will Howard as the starter",
+  "TB LT: Tristan Wirfs \u2192 Benjamin Chukwuma as the starter"
+ ],
+ "game_ids": [
+  "2026_16_TB_ATL",
+  "2026_16_WAS_MIN"
+ ],
+ "event_ids": [
+  "ev_1798049708_eebd3b26",
+  "ev_1798049708_f06260d7",
+  "ev_1798049708_69066fde",
+  "ev_1798049708_85b86082",
+  "ev_1798049708_d58bb7aa"
+ ],
+ "requested_at": "2026-12-23T18:15:18Z"
+}
