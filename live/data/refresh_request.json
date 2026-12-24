@@ -1,0 +1,22 @@
+{
+ "reasons": [
+  "Justin Walley: QUESTIONABLE \u2192 OUT (Concussion)",
+  "Treylon Burks: DOUBTFUL \u2192 OUT (Quadriceps)",
+  "Charles Omenihu: QUESTIONABLE \u2192 OUT (Calf)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_16_CIN_IND",
+  "2026_16_SF_KC",
+  "2026_16_WAS_MIN"
+ ],
+ "event_ids": [
+  "ev_1798135034_61282a38",
+  "ev_1798135034_f60c371c",
+  "ev_1798135034_c7f649fe",
+  "ev_1798135034_ccab2530",
+  "ev_1798135034_4216c852"
+ ],
+ "requested_at": "2026-12-24T17:58:35Z"
+}
