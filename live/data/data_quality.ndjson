@@ -2552,3 +2552,5 @@
 {"kind":"impossible_transition","detail":"00-0040243: IR -> ACTIVE","player_id":"00-0040243","source":"espn","system_received_at":"2026-12-23T23:33:24Z"}
 {"kind":"team_mismatch","detail":"00-0032412: report says PIT, roster says NYG","player_id":"00-0032412","source":"espn","system_received_at":"2026-12-24T03:44:39Z"}
 {"kind":"team_mismatch","detail":"00-0041263: report says ARI, roster says PIT","player_id":"00-0041263","source":"espn","system_received_at":"2026-12-24T03:44:39Z"}
+{"kind":"impossible_transition","detail":"00-0035253: IR -> ACTIVE","player_id":"00-0035253","source":"espn","system_received_at":"2026-12-24T23:17:06Z"}
+{"kind":"unknown_player","detail":"Josh Pitsenberger (HOU) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-24T23:17:06Z"}
