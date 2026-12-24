@@ -1,0 +1,19 @@
+{
+ "reasons": [
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)",
+  "DAL TE: Jake Ferguson \u2192 Brevyn Spann-Ford as the starter",
+  "PHI RB: Saquon Barkley \u2192 Tank Bigsby as the starter"
+ ],
+ "game_ids": [
+  "2026_16_SF_KC",
+  "2026_16_WAS_MIN"
+ ],
+ "event_ids": [
+  "ev_1798109909_12a6cfa7",
+  "ev_1798109909_4ce4fa86",
+  "ev_1798109909_02205109",
+  "ev_1798109909_7bd889b8"
+ ],
+ "requested_at": "2026-12-24T10:58:32Z"
+}
