@@ -1,0 +1,35 @@
+{
+ "reasons": [
+  "Salvon Ahmed: ACTIVE \u2192 INACTIVE",
+  "Case Keenum: ACTIVE \u2192 INACTIVE",
+  "Kaleb Johnson: ACTIVE \u2192 INACTIVE",
+  "Jordan van den Berg: ACTIVE \u2192 INACTIVE",
+  "Donovan Jennings: ACTIVE \u2192 INACTIVE",
+  "Jager Burton: ACTIVE \u2192 INACTIVE",
+  "Travis Glover: no report \u2192 INACTIVE",
+  "Joe Milton III: IR \u2192 OUT (Ankle)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)",
+  "ARI RB: Tyler Allgeier \u2192 Jeremiyah Love as the starter"
+ ],
+ "game_ids": [
+  "2026_16_GB_CHI",
+  "2026_16_HOU_PHI",
+  "2026_16_SF_KC",
+  "2026_16_WAS_MIN"
+ ],
+ "event_ids": [
+  "ev_1798221473_ff4466d8",
+  "ev_1798221473_8ccf786a",
+  "ev_1798221473_c5347510",
+  "ev_1798221473_0ceaae92",
+  "ev_1798221473_0c8ca368",
+  "ev_1798221473_612911b6",
+  "ev_1798221473_d881dfd3",
+  "ev_1798221473_391ea2fd",
+  "ev_1798221473_af1e83e6",
+  "ev_1798221473_24428aec",
+  "ev_1798221473_84eb4100"
+ ],
+ "requested_at": "2026-12-25T17:58:00Z"
+}
