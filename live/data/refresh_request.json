@@ -1,0 +1,31 @@
+{
+ "reasons": [
+  "Jonathan Jones: QUESTIONABLE \u2192 OUT (Ankle)",
+  "Jaden Crumedy: no report \u2192 INACTIVE",
+  "Wyatt Teller: ACTIVE \u2192 INACTIVE",
+  "Ajani Cornelius: ACTIVE \u2192 INACTIVE",
+  "Grant Calcaterra: no report \u2192 INACTIVE",
+  "Mason Graham: QUESTIONABLE \u2192 ACTIVE (Shin)",
+  "DeVonta Smith: ACTIVE \u2192 UNKNOWN (Glute)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_16_CLE_BAL",
+  "2026_16_HOU_PHI",
+  "2026_16_SF_KC",
+  "2026_16_WAS_MIN"
+ ],
+ "event_ids": [
+  "ev_1798164332_3136c5c5",
+  "ev_1798164332_1cfea6b8",
+  "ev_1798164332_0516f544",
+  "ev_1798164332_b5638e2d",
+  "ev_1798164332_57d1796a",
+  "ev_1798164332_61403106",
+  "ev_1798164332_5b5cb270",
+  "ev_1798164332_0d8bf2c7",
+  "ev_1798164332_192c0e0b"
+ ],
+ "requested_at": "2026-12-25T02:05:39Z"
+}
