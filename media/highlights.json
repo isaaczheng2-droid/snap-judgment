@@ -2,26 +2,10 @@
  "items": [
   {
    "type": "youtube",
-   "id": "w7A86M4p2Ic",
-   "title": "A Christmas Showdown feat. Christine Baranski | Buffalo Bills vs Denver Broncos Game Trailer!",
-   "source": "Bills",
-   "seconds": 74,
-   "uploaded": "2026-12"
-  },
-  {
-   "type": "youtube",
    "id": "S5_JmkmvCZ8",
    "title": "Bears-Packers Christmas Day hype trailer | Bears Buzz | Chicago Bears",
    "source": "Bears",
    "seconds": 110,
-   "uploaded": "2026-12"
-  },
-  {
-   "type": "youtube",
-   "id": "2qzuOy9wedI",
-   "title": "Trailer: Packers at Bears",
-   "source": "Packers",
-   "seconds": 70,
    "uploaded": "2026-12"
   },
   {
@@ -42,11 +26,19 @@
   },
   {
    "type": "youtube",
-   "id": "4SwctwFP-08",
-   "title": "Rams vs. Seahawks: Wreck the Halls | Game Trailer",
-   "source": "Rams",
-   "seconds": 78,
-   "uploaded": "2026-12"
+   "id": "TtKlFfVpsJI",
+   "title": "SUNDAY SCARIES | Hype | Atlanta Falcons",
+   "source": "Falcons",
+   "seconds": 45,
+   "uploaded": "2026-11"
+  },
+  {
+   "type": "youtube",
+   "id": "K5xNiaX4ZCA",
+   "title": "Week 4 Trailer: Ravens vs. Titans at The Bank | Baltimore Ravens",
+   "source": "Ravens",
+   "seconds": 100,
+   "uploaded": "2026-10"
   },
   {
    "type": "youtube",
@@ -142,7 +134,7 @@
    "title": "New England Patriots Super Bowl HYPE 🔥| We All We Got We All We Need",
    "source": "Patriots",
    "seconds": 66,
-   "uploaded": "2026-02"
+   "uploaded": "2026-03"
   },
   {
    "type": "youtube",
@@ -170,6 +162,14 @@
   },
   {
    "type": "youtube",
+   "id": "BSkiDbY6XYc",
+   "title": "Playoff trailer | Packers 2025 postseason",
+   "source": "Packers",
+   "seconds": 58,
+   "uploaded": "2026-01"
+  },
+  {
+   "type": "youtube",
    "id": "P2RfuapthN8",
    "title": "J.J. Watt's EPIC playoff message to H-Town 🔥 | Texans Hype",
    "source": "Texans",
@@ -186,10 +186,10 @@
   },
   {
    "type": "youtube",
-   "id": "tMCMrft1pCY",
-   "title": "Atlanta Falcons x JID 'Glory' | 2025 Season Kickoff Hype ft. Michael Vick",
-   "source": "Falcons",
-   "seconds": 130,
+   "id": "-JR-OPtJ75s",
+   "title": "2025 Buffalo Bills Season Hype Video With Jim Kelly, Thurman Thomas, Andre Reed, and Steve Tasker!",
+   "source": "Bills",
+   "seconds": 121,
    "uploaded": "2025-12"
   },
   {
@@ -222,14 +222,6 @@
    "title": "Not Done Yet. | Los Angeles Rams 2024 Playoff Trailer",
    "source": "Rams",
    "seconds": 113,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "IvJX0jczYD0",
-   "title": "2025 Eagles Hype Video",
-   "source": "Eagles",
-   "seconds": 344,
    "uploaded": "2025-12"
   },
   {
@@ -322,10 +314,26 @@
   },
   {
    "type": "youtube",
+   "id": "XzUs-o2SvFg",
+   "title": "HYPE VIDEO 🔥 Philadelphia Eagles vs NY Giants NFL Playoffs",
+   "source": "Eagles",
+   "seconds": 97,
+   "uploaded": "2023-12"
+  },
+  {
+   "type": "youtube",
    "id": "GaB0_u2r96M",
    "title": "Game Trailer: Arizona Cardinals vs. New England Patriots | Week 14",
    "source": "Cardinals",
    "seconds": 64,
+   "uploaded": "2022-12"
+  },
+  {
+   "type": "youtube",
+   "id": "SHilzIjoP64",
+   "title": "Can't Stop Now, We're Better Than Ever | Week 15 Hype Video",
+   "source": "Bengals",
+   "seconds": 61,
    "uploaded": "2022-12"
   },
   {
@@ -338,10 +346,10 @@
   },
   {
    "type": "youtube",
-   "id": "eQq5s_dPg_U",
-   "title": "There Is A Fire Within Us | Week 1 Hype Video",
-   "source": "Bengals",
-   "seconds": 88,
+   "id": "weerRdCbCVo",
+   "title": "This Is What It Feels Like To Bring It Home | Super Bowl LVI Hype Video",
+   "source": "Rams",
+   "seconds": 61,
    "uploaded": "2022-12"
   },
   {
@@ -350,22 +358,6 @@
    "title": "WEEK 9 HYPE TAPE: MIAMI DOLPHINS AT CHICAGO BEARS",
    "source": "Dolphins",
    "seconds": 53,
-   "uploaded": "2022-12"
-  },
-  {
-   "type": "youtube",
-   "id": "IMAGtvbMMPE",
-   "title": "Minnesota Vikings 2022 Winter Whiteout Hype Video",
-   "source": "Vikings",
-   "seconds": 56,
-   "uploaded": "2022-12"
-  },
-  {
-   "type": "youtube",
-   "id": "galaAZ4Eqho",
-   "title": "Bryant Young Narrates 49ers Playoff Hype Video | 49ers",
-   "source": "49ers",
-   "seconds": 87,
    "uploaded": "2022-12"
   },
   {
@@ -394,6 +386,14 @@
   },
   {
    "type": "youtube",
+   "id": "kYhr3oZB1rc",
+   "title": "Pepsi Hype Video: #DALvsLAC | Dallas Cowboys 2021",
+   "source": "Cowboys",
+   "seconds": 30,
+   "uploaded": "2021-12"
+  },
+  {
+   "type": "youtube",
    "id": "IGK9U-hZQJ8",
    "title": "Cowboys at Chiefs Hype | Dallas Cowboys 2021",
    "source": "Cowboys",
@@ -415,15 +415,7 @@
    "source": "Panthers",
    "seconds": 71,
    "uploaded": "2020-12"
-  },
-  {
-   "type": "youtube",
-   "id": "XczUajIlX1o",
-   "title": "Falcons vs Cowboys Hype | Dallas Cowboys 2020",
-   "source": "Cowboys",
-   "seconds": 32,
-   "uploaded": "2020-12"
   }
  ],
- "updated": "2026-12-25T16:40:28Z"
+ "updated": "2026-12-26T15:45:18Z"
 }
