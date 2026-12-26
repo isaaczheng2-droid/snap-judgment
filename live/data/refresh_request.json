@@ -1,0 +1,18 @@
+{
+ "reasons": [
+  "Ed Oliver: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Christian McCaffrey: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_16_BUF_DEN",
+  "2026_16_SF_KC",
+  "2026_16_WAS_MIN"
+ ],
+ "event_ids": [
+  "ev_1798303263_491f5fd3",
+  "ev_1798303263_98b5a012",
+  "ev_1798303263_6f4e897e"
+ ],
+ "requested_at": "2026-12-26T16:41:13Z"
+}
