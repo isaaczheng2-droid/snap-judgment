@@ -10,6 +10,22 @@
   },
   {
    "type": "youtube",
+   "id": "2qzuOy9wedI",
+   "title": "Trailer: Packers at Bears",
+   "source": "Packers",
+   "seconds": 70,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
+   "id": "foSlMvCONlY",
+   "title": "Week 16 Game Trailer vs. Bengals",
+   "source": "Colts",
+   "seconds": 82,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
    "id": "EWLChfy2bNw",
    "title": "Week 15 Game Trailer for Colts vs. Titans",
    "source": "Colts",
@@ -26,26 +42,18 @@
   },
   {
    "type": "youtube",
-   "id": "TtKlFfVpsJI",
-   "title": "SUNDAY SCARIES | Hype | Atlanta Falcons",
+   "id": "x5OV5G5NEeU",
+   "title": "WELCOME TO GOTHAM CITY 🔥 Jets vs Patriots Hype Video",
+   "source": "Jets",
+   "seconds": 53,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
+   "id": "UMHBj1NfZl4",
+   "title": "\"Remind Them.\" | HYPE | Atlanta Falcons",
    "source": "Falcons",
-   "seconds": 45,
-   "uploaded": "2026-11"
-  },
-  {
-   "type": "youtube",
-   "id": "K5xNiaX4ZCA",
-   "title": "Week 4 Trailer: Ravens vs. Titans at The Bank | Baltimore Ravens",
-   "source": "Ravens",
-   "seconds": 100,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
-   "id": "AKP-ez2k1jI",
-   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
-   "source": "Colts",
-   "seconds": 54,
+   "seconds": 64,
    "uploaded": "2026-10"
   },
   {
@@ -62,14 +70,6 @@
    "title": "The Perfect Storm. | Week 1 Game Day Trailer",
    "source": "Cardinals",
    "seconds": 56,
-   "uploaded": "2026-09"
-  },
-  {
-   "type": "youtube",
-   "id": "CXVvfw9vooA",
-   "title": "Back at Home | HYPE | Atlanta Falcons",
-   "source": "Falcons",
-   "seconds": 54,
    "uploaded": "2026-09"
   },
   {
@@ -106,14 +106,6 @@
   },
   {
    "type": "youtube",
-   "id": "CgA_b5CzuPI",
-   "title": "BUILT FOR THIS | 2026 New York Jets Official Hype Video",
-   "source": "Jets",
-   "seconds": 116,
-   "uploaded": "2026-09"
-  },
-  {
-   "type": "youtube",
    "id": "wOY1kvSKCmE",
    "title": "Philadelphia Eagles 2026 Season Hype Video",
    "source": "Eagles",
@@ -130,11 +122,27 @@
   },
   {
    "type": "youtube",
+   "id": "gsx5OLZhoQ0",
+   "title": "Building A Monster | Dallas Cowboys 2026 Hype Video",
+   "source": "Cowboys",
+   "seconds": 144,
+   "uploaded": "2026-04"
+  },
+  {
+   "type": "youtube",
    "id": "We_qOSnrS0I",
    "title": "New England Patriots Super Bowl HYPE 🔥| We All We Got We All We Need",
    "source": "Patriots",
    "seconds": 66,
    "uploaded": "2026-03"
+  },
+  {
+   "type": "youtube",
+   "id": "wz_FtmyceUg",
+   "title": "Where Else Would You Rather Be? | Buffalo Bills 2025 Playoff Hype Video",
+   "source": "Bills",
+   "seconds": 136,
+   "uploaded": "2026-01"
   },
   {
    "type": "youtube",
@@ -186,10 +194,10 @@
   },
   {
    "type": "youtube",
-   "id": "-JR-OPtJ75s",
-   "title": "2025 Buffalo Bills Season Hype Video With Jim Kelly, Thurman Thomas, Andre Reed, and Steve Tasker!",
-   "source": "Bills",
-   "seconds": 121,
+   "id": "tMCMrft1pCY",
+   "title": "Atlanta Falcons x JID 'Glory' | 2025 Season Kickoff Hype ft. Michael Vick",
+   "source": "Falcons",
+   "seconds": 130,
    "uploaded": "2025-12"
   },
   {
@@ -198,14 +206,6 @@
    "title": "The Climb Continues: The Denver Broncos’ 2024 playoff hype video",
    "source": "Broncos",
    "seconds": 64,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "M8I3QnmQook",
-   "title": "Welcome back | Packers 2025 season trailer",
-   "source": "Packers",
-   "seconds": 93,
    "uploaded": "2025-12"
   },
   {
@@ -238,14 +238,6 @@
    "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
    "source": "Buccaneers",
    "seconds": 119,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "dj2WhkyGZNw",
-   "title": "Rams vs. Titans Week 2 | Hype Video",
-   "source": "Titans",
-   "seconds": 47,
    "uploaded": "2025-12"
   },
   {
@@ -330,18 +322,18 @@
   },
   {
    "type": "youtube",
-   "id": "SHilzIjoP64",
-   "title": "Can't Stop Now, We're Better Than Ever | Week 15 Hype Video",
-   "source": "Bengals",
-   "seconds": 61,
-   "uploaded": "2022-12"
-  },
-  {
-   "type": "youtube",
    "id": "11is_ndJ2eI",
    "title": "Are You Afraid of the Dark? | Week 8 Hype Video",
    "source": "Bengals",
    "seconds": 82,
+   "uploaded": "2022-12"
+  },
+  {
+   "type": "youtube",
+   "id": "SHilzIjoP64",
+   "title": "Can't Stop Now, We're Better Than Ever | Week 15 Hype Video",
+   "source": "Bengals",
+   "seconds": 61,
    "uploaded": "2022-12"
   },
   {
@@ -358,6 +350,22 @@
    "title": "WEEK 9 HYPE TAPE: MIAMI DOLPHINS AT CHICAGO BEARS",
    "source": "Dolphins",
    "seconds": 53,
+   "uploaded": "2022-12"
+  },
+  {
+   "type": "youtube",
+   "id": "IMAGtvbMMPE",
+   "title": "Minnesota Vikings 2022 Winter Whiteout Hype Video",
+   "source": "Vikings",
+   "seconds": 56,
+   "uploaded": "2022-12"
+  },
+  {
+   "type": "youtube",
+   "id": "SMS463ZOyec",
+   "title": "Playoff Divisional Round vs Bengals | Hype Video",
+   "source": "Titans",
+   "seconds": 82,
    "uploaded": "2022-12"
   },
   {
@@ -394,18 +402,18 @@
   },
   {
    "type": "youtube",
-   "id": "IGK9U-hZQJ8",
-   "title": "Cowboys at Chiefs Hype | Dallas Cowboys 2021",
-   "source": "Cowboys",
-   "seconds": 39,
+   "id": "gXB-H9LBXwY",
+   "title": "No Room For Error | 2021 Week 7 Seahawks vs New Orleans Saints Hype Video",
+   "source": "Seahawks",
+   "seconds": 69,
    "uploaded": "2021-12"
   },
   {
    "type": "youtube",
-   "id": "N-z9XYvekIk",
-   "title": "Tennessee Titans at Seattle Seahawks | Hype Videos",
+   "id": "GlqCnWjYTR8",
+   "title": "Putting in the Work | Hype Videos",
    "source": "Titans",
-   "seconds": 59,
+   "seconds": 168,
    "uploaded": "2021-12"
   },
   {
@@ -417,5 +425,5 @@
    "uploaded": "2020-12"
   }
  ],
- "updated": "2026-12-26T15:45:18Z"
+ "updated": "2026-12-27T16:19:28Z"
 }
