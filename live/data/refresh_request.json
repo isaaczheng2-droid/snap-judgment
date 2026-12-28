@@ -1,0 +1,27 @@
+{
+ "reasons": [
+  "Myles Garrett: QUESTIONABLE \u2192 ACTIVE (Knee)",
+  "Malik Willis: ACTIVE \u2192 OUT (Groin)",
+  "Tyler Onyedim: INACTIVE \u2192 ACTIVE (Illness)",
+  "Calais Campbell: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Ed Oliver: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Mason Graham: ACTIVE \u2192 UNKNOWN (Shin)",
+  "NE QB: Tommy DeVito \u2192 Drake Maye as the starter"
+ ],
+ "game_ids": [
+  "2026_16_BUF_DEN",
+  "2026_16_CLE_BAL",
+  "2026_16_LAC_MIA",
+  "2026_16_LA_SEA"
+ ],
+ "event_ids": [
+  "ev_1798498920_3f8ef170",
+  "ev_1798498920_db2d0d31",
+  "ev_1798498920_0fb1a013",
+  "ev_1798498920_dcc406ec",
+  "ev_1798498920_a3ded2a7",
+  "ev_1798498920_2eba84de",
+  "ev_1798498920_cbeed133"
+ ],
+ "requested_at": "2026-12-28T23:02:01Z"
+}
