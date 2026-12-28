@@ -1,0 +1,35 @@
+{
+ "reasons": [
+  "Window finished: Sunday 4:05 PM ET games (2 final)",
+  "Box scores updated: player results and the paper test can be graded",
+  "Otito Ogbonnia: QUESTIONABLE \u2192 OUT (Ankle)",
+  "Travis Hunter: QUESTIONABLE \u2192 OUT (Thumb)",
+  "Justin Barron: ACTIVE \u2192 INACTIVE",
+  "Elijah Klein: ACTIVE \u2192 INACTIVE",
+  "Zacch Pickens: no report \u2192 INACTIVE",
+  "Bryan Thomas Jr.: ACTIVE \u2192 INACTIVE",
+  "Albert Regis: ACTIVE \u2192 INACTIVE",
+  "Kaevon Merriweather: ACTIVE \u2192 INACTIVE",
+  "Jalen Huskey: ACTIVE \u2192 INACTIVE",
+  "Calais Campbell: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)"
+ ],
+ "game_ids": [
+  "2026_16_BUF_DEN",
+  "2026_16_CLE_BAL",
+  "2026_16_JAX_DAL"
+ ],
+ "event_ids": [
+  "ev_1798424596_34282ca4",
+  "ev_1798424596_a5773cdd",
+  "ev_1798424596_bbccdc18",
+  "ev_1798424596_61a823ea",
+  "ev_1798424596_4abfbaf4",
+  "ev_1798424596_91bb8921",
+  "ev_1798424596_ddefc9fb",
+  "ev_1798424596_a3f16928",
+  "ev_1798424596_55b0c6ab",
+  "ev_1798424596_7b2ed8c8",
+  "ev_1798424596_68273845"
+ ],
+ "requested_at": "2026-12-28T02:23:17Z"
+}
