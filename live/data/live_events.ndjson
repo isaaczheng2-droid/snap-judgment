@@ -69395,3 +69395,27 @@
 {"event_id":"ev_1798436756_ac2324d1","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_16_HOU_PHI","player_id":"00-0040587","team_id":"PHI","severity":"MEDIUM","previous_value":"ACTIVE","new_value":"UNKNOWN","detail":"Drew Kendall: ACTIVE \u2192 UNKNOWN (Knee)","source":"nflverse:injuries","occurred_at":"2026-12-28T05:45:56Z","received_at":"2026-12-28T05:45:56Z","processed":false,"prediction_recalculated":false,"impact_tier":"MODERATE","impact_reasons":["starter (depth chart rank 1)"],"player_name":"Drew Kendall","system_received_at":"2026-12-28T05:45:57Z"}
 {"event_id":"ev_1798436756_7f132bae","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_16_SF_KC","player_id":"00-0034815","team_id":"SF","severity":"MEDIUM","previous_value":"ACTIVE","new_value":"UNKNOWN","detail":"Fred Warner: ACTIVE \u2192 UNKNOWN (Ankle)","source":"nflverse:injuries","occurred_at":"2026-12-28T05:45:56Z","received_at":"2026-12-28T05:45:56Z","processed":false,"prediction_recalculated":false,"impact_tier":"MODERATE","impact_reasons":["starter (depth chart rank 1)"],"player_name":"Fred Warner","system_received_at":"2026-12-28T05:45:57Z"}
 {"event_id":"ev_1798436756_8ad07791","event_type":"PLAYER_STATUS_CHANGE","game_id":"2026_16_NE_NYJ","player_id":"00-0034828","team_id":"NE","severity":"LOW","previous_value":"OUT","new_value":"IR","detail":"Harold Landry III: OUT \u2192 IR","source":"nflverse:rosters","occurred_at":"2026-12-28T05:45:56Z","received_at":"2026-12-28T05:45:56Z","processed":false,"prediction_recalculated":false,"impact_tier":"LOW","impact_reasons":["depth rank 3"],"player_name":"Harold Landry III","system_received_at":"2026-12-28T05:45:57Z"}
+{"event_id":"ev_1798436756_419d2220","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_a934a5c8","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_ac2324d1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_88b6a314","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_0c87dcfd","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_286a9af7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_55edb1d7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_5aeafb44","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_78331e3f","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_8ad07791","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_ac0562a5","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_7f132bae","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_aad37acb","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_d3ee2229","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_116a553a","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_4ec4fe7e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_37e1b292","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_2004ee69","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_a101841d","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_2298aae7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_d9083488","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_917e7c4b","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_15910341","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
+{"event_id":"ev_1798436756_c260a9c9","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2026-12-28T05:56:04Z"}
