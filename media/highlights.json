@@ -26,19 +26,19 @@
   },
   {
    "type": "youtube",
+   "id": "EWLChfy2bNw",
+   "title": "Week 15 Game Trailer for Colts vs. Titans",
+   "source": "Colts",
+   "seconds": 46,
+   "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
    "id": "x5OV5G5NEeU",
    "title": "WELCOME TO GOTHAM CITY 🔥 Jets vs Patriots Hype Video",
    "source": "Jets",
    "seconds": 53,
    "uploaded": "2026-12"
-  },
-  {
-   "type": "youtube",
-   "id": "AKP-ez2k1jI",
-   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
-   "source": "Colts",
-   "seconds": 54,
-   "uploaded": "2026-10"
   },
   {
    "type": "youtube",
@@ -70,14 +70,6 @@
    "title": "2026 Buffalo Bills Season Hype Video With Ryan Fitzpatrick and Josh Allen!",
    "source": "Bills",
    "seconds": 141,
-   "uploaded": "2026-09"
-  },
-  {
-   "type": "youtube",
-   "id": "1VdsHPILlaM",
-   "title": "The Mission Begins | 2026 Dallas Cowboys Hype Video",
-   "source": "Cowboys",
-   "seconds": 65,
    "uploaded": "2026-09"
   },
   {
@@ -122,19 +114,19 @@
   },
   {
    "type": "youtube",
-   "id": "gsx5OLZhoQ0",
-   "title": "Building A Monster | Dallas Cowboys 2026 Hype Video",
-   "source": "Cowboys",
-   "seconds": 144,
-   "uploaded": "2026-04"
+   "id": "RuJbHATlLXg",
+   "title": "2026 Season Trailer, Featuring Chris Godwin Jr. | Tampa Bay Buccaneers",
+   "source": "Buccaneers",
+   "seconds": 151,
+   "uploaded": "2026-09"
   },
   {
    "type": "youtube",
-   "id": "wz_FtmyceUg",
-   "title": "Where Else Would You Rather Be? | Buffalo Bills 2025 Playoff Hype Video",
-   "source": "Bills",
-   "seconds": 136,
-   "uploaded": "2026-02"
+   "id": "Ue3TIowkHMc",
+   "title": "MINDSET 😤 | Kansas City Chiefs 2026 Preseason HYPE Video 🔥",
+   "source": "Chiefs",
+   "seconds": 67,
+   "uploaded": "2026-08"
   },
   {
    "type": "youtube",
@@ -194,6 +186,14 @@
   },
   {
    "type": "youtube",
+   "id": "-JR-OPtJ75s",
+   "title": "2025 Buffalo Bills Season Hype Video With Jim Kelly, Thurman Thomas, Andre Reed, and Steve Tasker!",
+   "source": "Bills",
+   "seconds": 121,
+   "uploaded": "2025-12"
+  },
+  {
+   "type": "youtube",
    "id": "l0xd523i4qQ",
    "title": "The Climb Continues: The Denver Broncos’ 2024 playoff hype video",
    "source": "Broncos",
@@ -218,14 +218,6 @@
   },
   {
    "type": "youtube",
-   "id": "eskllONh3pA",
-   "title": "NOISE 🗣️ 2025 Home HYPE Video | Kansas City Chiefs 🔴🟡",
-   "source": "Chiefs",
-   "seconds": 83,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
    "id": "THohdR9TUr0",
    "title": "Not Done Yet. | Los Angeles Rams 2024 Playoff Trailer",
    "source": "Rams",
@@ -246,14 +238,6 @@
    "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
    "source": "Buccaneers",
    "seconds": 60,
-   "uploaded": "2025-12"
-  },
-  {
-   "type": "youtube",
-   "id": "uGQcYEDQoe8",
-   "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
-   "source": "Buccaneers",
-   "seconds": 119,
    "uploaded": "2025-12"
   },
   {
@@ -394,10 +378,34 @@
   },
   {
    "type": "youtube",
-   "id": "gXB-H9LBXwY",
-   "title": "No Room For Error | 2021 Week 7 Seahawks vs New Orleans Saints Hype Video",
-   "source": "Seahawks",
-   "seconds": 69,
+   "id": "wbn2OZ3OawE",
+   "title": "Browns vs. Steelers Hype Video (Week 17) | Cleveland Browns",
+   "source": "Browns",
+   "seconds": 42,
+   "uploaded": "2021-12"
+  },
+  {
+   "type": "youtube",
+   "id": "75Wsv7IUAV0",
+   "title": "Browns vs. Bears Game Day Hype Video | Cleveland Browns",
+   "source": "Browns",
+   "seconds": 45,
+   "uploaded": "2021-12"
+  },
+  {
+   "type": "youtube",
+   "id": "kYhr3oZB1rc",
+   "title": "Pepsi Hype Video: #DALvsLAC | Dallas Cowboys 2021",
+   "source": "Cowboys",
+   "seconds": 30,
+   "uploaded": "2021-12"
+  },
+  {
+   "type": "youtube",
+   "id": "IGK9U-hZQJ8",
+   "title": "Cowboys at Chiefs Hype | Dallas Cowboys 2021",
+   "source": "Cowboys",
+   "seconds": 39,
    "uploaded": "2021-12"
   },
   {
@@ -417,5 +425,5 @@
    "uploaded": "2020-12"
   }
  ],
- "updated": "2026-12-28T20:08:42Z"
+ "updated": "2026-12-29T17:22:47Z"
 }
