@@ -1,0 +1,39 @@
+{
+ "reasons": [
+  "Marlon Humphrey: ACTIVE \u2192 QUESTIONABLE (Neck)",
+  "Chase Brown: OUT \u2192 ACTIVE (Ankle)",
+  "Dominic Zvada: ACTIVE \u2192 INACTIVE",
+  "Isaac TeSlaa: ACTIVE \u2192 INACTIVE",
+  "Isiah Pacheco: QUESTIONABLE \u2192 OUT (Ankle)",
+  "Thomas Fidone II: no report \u2192 INACTIVE",
+  "J.C. Davis: ACTIVE \u2192 INACTIVE",
+  "Tyrus Wheat: no report \u2192 INACTIVE",
+  "Ennis Rakestraw Jr.: ACTIVE \u2192 INACTIVE (Shoulder)",
+  "Keith Abney II: ACTIVE \u2192 INACTIVE",
+  "Roger Rosengarten: ACTIVE \u2192 UNKNOWN (Concussion)",
+  "Ed Oliver: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)"
+ ],
+ "game_ids": [
+  "2026_16_BUF_DEN",
+  "2026_16_CIN_IND",
+  "2026_16_CLE_BAL",
+  "2026_16_NYG_DET"
+ ],
+ "event_ids": [
+  "ev_1798517216_e8980e30",
+  "ev_1798517216_08fb55a3",
+  "ev_1798517216_b62d7c36",
+  "ev_1798517216_f5519507",
+  "ev_1798517216_b7bd6ac1",
+  "ev_1798517216_e4de57eb",
+  "ev_1798517216_7f6416ba",
+  "ev_1798517216_78e3c252",
+  "ev_1798517216_177500e6",
+  "ev_1798517216_8f9a18b6",
+  "ev_1798517216_a59c9711",
+  "ev_1798517216_111a2827",
+  "ev_1798517216_80302137",
+  "ev_1798517216_ae08ea8f"
+ ],
+ "requested_at": "2026-12-29T04:06:57Z"
+}
