@@ -2581,3 +2581,6 @@
 {"kind":"unknown_player","detail":"Zach Davidson (BUF) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-29T14:00:45Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-29T14:00:45Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-29T21:37:06Z"}
+{"kind":"team_mismatch","detail":"00-0039725: report says MIA, roster says NO","player_id":"00-0039725","source":"espn","system_received_at":"2026-12-30T02:17:05Z"}
+{"kind":"team_mismatch","detail":"00-0041077: report says TEN, roster says MIA","player_id":"00-0041077","source":"espn","system_received_at":"2026-12-30T02:17:05Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-30T02:17:05Z"}
