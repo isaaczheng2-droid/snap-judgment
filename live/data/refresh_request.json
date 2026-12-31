@@ -1,0 +1,18 @@
+{
+ "reasons": [
+  "Khalil Mack: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_17_KC_LAC",
+  "2026_17_SEA_CAR",
+  "2026_17_WAS_JAX"
+ ],
+ "event_ids": [
+  "ev_1798732054_7d4544ad",
+  "ev_1798732054_7f97c2e8",
+  "ev_1798732054_7976bdf2"
+ ],
+ "requested_at": "2026-12-31T15:47:52Z"
+}
