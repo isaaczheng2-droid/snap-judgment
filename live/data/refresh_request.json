@@ -1,0 +1,49 @@
+{
+ "reasons": [
+  "Moro Ojomo: ACTIVE \u2192 QUESTIONABLE (Groin)",
+  "Quinyon Mitchell: no report \u2192 QUESTIONABLE (Shoulder)",
+  "Jalen Carter: ACTIVE \u2192 QUESTIONABLE (Hand)",
+  "Tommy DeVito: ACTIVE \u2192 QUESTIONABLE (Chest)",
+  "Denzel Burke: no report \u2192 QUESTIONABLE (Concussion)",
+  "Quinnen Williams: no report \u2192 QUESTIONABLE (Ribs)",
+  "Folorunso Fatukasi: ACTIVE \u2192 QUESTIONABLE (Toe)",
+  "DeVonta Smith: ACTIVE \u2192 QUESTIONABLE (Calf)",
+  "Cory Durden: QUESTIONABLE \u2192 ACTIVE",
+  "Sione Vaki: ACTIVE \u2192 QUESTIONABLE (Ribs)",
+  "Riley Moss: QUESTIONABLE \u2192 ACTIVE",
+  "Myles Garrett: ACTIVE \u2192 QUESTIONABLE (Knee)"
+ ],
+ "game_ids": [
+  "2026_17_BAL_CIN",
+  "2026_17_BUF_MIA",
+  "2026_17_DEN_NE",
+  "2026_17_DET_CHI",
+  "2026_17_LA_TB",
+  "2026_17_LV_ARI",
+  "2026_17_NO_ATL",
+  "2026_17_NYG_DAL",
+  "2026_17_PHI_SF"
+ ],
+ "event_ids": [
+  "ev_1798675694_4dffe808",
+  "ev_1798675694_273122d6",
+  "ev_1798675694_348c95a3",
+  "ev_1798675694_ac9fb78a",
+  "ev_1798675694_34cbbc4a",
+  "ev_1798675694_171ab2c7",
+  "ev_1798675694_8e8fa080",
+  "ev_1798675694_0a56897a",
+  "ev_1798675694_ca5d25b9",
+  "ev_1798675694_f04f5523",
+  "ev_1798675694_6f37cebb",
+  "ev_1798675694_31fa6ea4",
+  "ev_1798675694_97da2831",
+  "ev_1798675694_7a461a55",
+  "ev_1798675694_a0088a63",
+  "ev_1798675694_ceb521b9",
+  "ev_1798675694_cd3fbb42",
+  "ev_1798675694_325d2515",
+  "ev_1798675694_736cb0c6"
+ ],
+ "requested_at": "2026-12-31T00:08:25Z"
+}
