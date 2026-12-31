@@ -2589,3 +2589,4 @@
 {"kind":"unknown_player","detail":"Titus Leo (SF) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-31T00:08:14Z"}
 {"kind":"impossible_transition","detail":"00-0040012: IR -> ACTIVE","player_id":"00-0040012","source":"espn","system_received_at":"2026-12-31T00:08:14Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-31T00:08:14Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-31T07:28:05Z"}
