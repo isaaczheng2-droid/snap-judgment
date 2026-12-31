@@ -1,0 +1,36 @@
+{
+ "reasons": [
+  "Josh Cameron: QUESTIONABLE \u2192 ACTIVE (Neck)",
+  "Felix Anudike-Uzomah: QUESTIONABLE \u2192 OUT (Elbow)",
+  "Jaylon Johnson: QUESTIONABLE \u2192 ACTIVE (Illness)",
+  "Woody Marks: ACTIVE \u2192 QUESTIONABLE (Ankle)",
+  "Treylon Burks: QUESTIONABLE \u2192 OUT (Quadriceps)",
+  "Cam Lewis: ACTIVE \u2192 QUESTIONABLE (Illness)",
+  "Khalil Mack: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)",
+  "BAL LT: Carson Vinson \u2192 Ronnie Stanley as the starter",
+  "CAR LT: Rasheed Walker \u2192 Ikem Ekwonu as the starter"
+ ],
+ "game_ids": [
+  "2026_17_DET_CHI",
+  "2026_17_HOU_GB",
+  "2026_17_KC_LAC",
+  "2026_17_SEA_CAR",
+  "2026_17_WAS_JAX"
+ ],
+ "event_ids": [
+  "ev_1798752962_246fa554",
+  "ev_1798752962_abcd0296",
+  "ev_1798752962_06a5989f",
+  "ev_1798752962_fb06f190",
+  "ev_1798752962_548cdd3c",
+  "ev_1798752962_33370c16",
+  "ev_1798752962_d5777410",
+  "ev_1798752962_dde2a806",
+  "ev_1798752962_cd97ffe4",
+  "ev_1798752962_432334d7",
+  "ev_1798752962_fb7bf2ee"
+ ],
+ "requested_at": "2026-12-31T21:36:04Z"
+}
