@@ -1,0 +1,28 @@
+{
+ "reasons": [
+  "Box scores updated: player results and the paper test can be graded",
+  "Drake London: QUESTIONABLE \u2192 ACTIVE (Concussion)",
+  "Carnell Tate: QUESTIONABLE \u2192 OUT (Ankle)",
+  "CeeDee Lamb: QUESTIONABLE \u2192 DOUBTFUL (Concussion)",
+  "Khalil Mack: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_17_KC_LAC",
+  "2026_17_NO_ATL",
+  "2026_17_NYG_DAL",
+  "2026_17_PIT_TEN",
+  "2026_17_SEA_CAR",
+  "2026_17_WAS_JAX"
+ ],
+ "event_ids": [
+  "ev_1798828501_b229422c",
+  "ev_1798828501_03361904",
+  "ev_1798828501_27651f0a",
+  "ev_1798828501_5da3bb67",
+  "ev_1798828501_e05e50cd",
+  "ev_1798828501_549af303"
+ ],
+ "requested_at": "2027-01-01T18:35:14Z"
+}
