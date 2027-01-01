@@ -2592,3 +2592,5 @@
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-31T07:28:05Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-31T15:47:34Z"}
 {"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2026-12-31T21:36:02Z"}
+{"kind":"team_mismatch","detail":"00-0040895: report says PHI, roster says SEA","player_id":"00-0040895","source":"espn","system_received_at":"2027-01-01T02:12:57Z"}
+{"kind":"unknown_player","detail":"Greg Desrosiers Jr. (LAC) could not be resolved to an id","player_id":null,"source":"espn","system_received_at":"2027-01-01T02:12:57Z"}
