@@ -1,0 +1,23 @@
+{
+ "reasons": [
+  "Window finished: Thursday 8:15 PM ET game (1 final)",
+  "Box scores updated: player results and the paper test can be graded",
+  "Nate Wiggins: ACTIVE \u2192 QUESTIONABLE (Knee)",
+  "Khalil Mack: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_17_BAL_CIN",
+  "2026_17_KC_LAC",
+  "2026_17_SEA_CAR",
+  "2026_17_WAS_JAX"
+ ],
+ "event_ids": [
+  "ev_1798798704_fbe78e40",
+  "ev_1798798704_d68f5579",
+  "ev_1798798704_6f12d304",
+  "ev_1798798704_811c5022"
+ ],
+ "requested_at": "2027-01-01T10:18:32Z"
+}
