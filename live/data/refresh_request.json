@@ -1,0 +1,21 @@
+{
+ "reasons": [
+  "Adam Butler: ACTIVE \u2192 QUESTIONABLE (Back)",
+  "Khalil Mack: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_17_KC_LAC",
+  "2026_17_LV_ARI",
+  "2026_17_SEA_CAR",
+  "2026_17_WAS_JAX"
+ ],
+ "event_ids": [
+  "ev_1798809286_111fbbc0",
+  "ev_1798809286_5b16f721",
+  "ev_1798809286_a745387a",
+  "ev_1798809286_250a4645"
+ ],
+ "requested_at": "2027-01-01T13:14:46Z"
+}
