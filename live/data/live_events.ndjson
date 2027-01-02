@@ -73053,3 +73053,23 @@
 {"event_id":"ev_1798901508_2a60be51","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_17_NO_ATL","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":"NONE","new_value":"LOW","detail":"Weather impact NONE \u2192 LOW (worsening)","source":"openmeteo","occurred_at":"2027-01-02T14:51:48Z","received_at":"2027-01-02T14:51:48Z","processed":false,"prediction_recalculated":false,"field":"impact","system_received_at":"2027-01-02T14:52:00Z"}
 {"event_id":"ev_1798901514_19674c51","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_17_LA_TB","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":"LOW","new_value":"NONE","detail":"Weather impact LOW \u2192 NONE (improving)","source":"openmeteo","occurred_at":"2027-01-02T14:51:54Z","received_at":"2027-01-02T14:51:54Z","processed":false,"prediction_recalculated":false,"field":"impact","system_received_at":"2027-01-02T14:52:00Z"}
 {"event_id":"ev_1798901519_e4f9ae65","event_type":"WEATHER_CHANGE_EVENT","game_id":"2026_17_DEN_NE","player_id":null,"team_id":null,"severity":"MEDIUM","previous_value":"NONE","new_value":"LOW","detail":"Weather impact NONE \u2192 LOW (worsening)","source":"openmeteo","occurred_at":"2027-01-02T14:51:59Z","received_at":"2027-01-02T14:51:59Z","processed":false,"prediction_recalculated":false,"field":"impact","system_received_at":"2027-01-02T14:52:00Z"}
+{"event_id":"ev_1798901507_34cb46aa","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_09520067","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_61bd04e7","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_bbcb5a53","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_fc922234","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_7033e7cc","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_f23005f5","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901508_2a60be51","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_b8b230b3","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_2776412e","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_1b925f86","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_841294d8","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901514_19674c51","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_84b8df48","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_d8f73f96","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_d5ce20e1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_aed02de1","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_7f848e08","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901507_9562176c","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
+{"event_id":"ev_1798901519_e4f9ae65","marker":true,"processed":true,"prediction_recalculated":false,"system_received_at":"2027-01-02T14:57:45Z"}
