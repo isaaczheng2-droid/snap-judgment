@@ -1,0 +1,34 @@
+{
+ "reasons": [
+  "Tanoa Togiai: ACTIVE \u2192 INACTIVE",
+  "Athan Kaliakmanis: ACTIVE \u2192 INACTIVE",
+  "Robert Henry Jr.: ACTIVE \u2192 INACTIVE",
+  "Bryan Thomas Jr.: ACTIVE \u2192 INACTIVE",
+  "Albert Regis: ACTIVE \u2192 INACTIVE",
+  "Deonte Banks: QUESTIONABLE \u2192 OUT (Concussion)",
+  "Jalen Carter: DOUBTFUL \u2192 OUT (Neck)",
+  "Khalil Mack: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jaxon Smith-Njigba: ACTIVE \u2192 UNKNOWN (Not injury related - resting player)",
+  "Jayden Daniels: ACTIVE \u2192 UNKNOWN (Elbow)"
+ ],
+ "game_ids": [
+  "2026_17_KC_LAC",
+  "2026_17_NYG_DAL",
+  "2026_17_PHI_SF",
+  "2026_17_SEA_CAR",
+  "2026_17_WAS_JAX"
+ ],
+ "event_ids": [
+  "ev_1798921136_b4355fbc",
+  "ev_1798921136_4a0bf46c",
+  "ev_1798921136_a7ab9a65",
+  "ev_1798921136_efb05194",
+  "ev_1798921136_2ecdaba3",
+  "ev_1798921136_2c4e642d",
+  "ev_1798921136_6426bfa4",
+  "ev_1798921136_5395dc95",
+  "ev_1798921136_55da66ee",
+  "ev_1798921136_feeef381"
+ ],
+ "requested_at": "2027-01-02T20:19:06Z"
+}
