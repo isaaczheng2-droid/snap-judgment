@@ -2,6 +2,14 @@
  "items": [
   {
    "type": "youtube",
+   "id": "VbwAt-FEQjs",
+   "title": "Bears-Lions hype trailer | Bears Buzz | Chicago Bears",
+   "source": "Bears",
+   "seconds": 109,
+   "uploaded": "2027-01"
+  },
+  {
+   "type": "youtube",
    "id": "2qzuOy9wedI",
    "title": "Trailer: Packers at Bears",
    "source": "Packers",
@@ -14,14 +22,6 @@
    "title": "Week 16 Game Trailer vs. Bengals",
    "source": "Colts",
    "seconds": 82,
-   "uploaded": "2026-12"
-  },
-  {
-   "type": "youtube",
-   "id": "EWLChfy2bNw",
-   "title": "Week 15 Game Trailer for Colts vs. Titans",
-   "source": "Colts",
-   "seconds": 46,
    "uploaded": "2026-12"
   },
   {
@@ -39,6 +39,14 @@
    "source": "Jets",
    "seconds": 53,
    "uploaded": "2026-12"
+  },
+  {
+   "type": "youtube",
+   "id": "AKP-ez2k1jI",
+   "title": "Game Trailer : Week 6 vs. The Tennessee Titans",
+   "source": "Colts",
+   "seconds": 54,
+   "uploaded": "2026-11"
   },
   {
    "type": "youtube",
@@ -82,18 +90,18 @@
   },
   {
    "type": "youtube",
-   "id": "Pd3euunJiRo",
-   "title": "2026 Chicago Bears Season Hype",
-   "source": "Bears",
-   "seconds": 100,
-   "uploaded": "2026-10"
-  },
-  {
-   "type": "youtube",
    "id": "1VdsHPILlaM",
    "title": "The Mission Begins | 2026 Dallas Cowboys Hype Video",
    "source": "Cowboys",
    "seconds": 65,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
+   "id": "OT05-kPXi78",
+   "title": "2026 Texans Season Hype Video | ONE CITY. ONE FAMILY. ONE SWARM.",
+   "source": "Texans",
+   "seconds": 121,
    "uploaded": "2026-10"
   },
   {
@@ -130,11 +138,27 @@
   },
   {
    "type": "youtube",
+   "id": "RuJbHATlLXg",
+   "title": "2026 Season Trailer, Featuring Chris Godwin Jr. | Tampa Bay Buccaneers",
+   "source": "Buccaneers",
+   "seconds": 151,
+   "uploaded": "2026-10"
+  },
+  {
+   "type": "youtube",
    "id": "Ue3TIowkHMc",
    "title": "MINDSET 😤 | Kansas City Chiefs 2026 Preseason HYPE Video 🔥",
    "source": "Chiefs",
    "seconds": 67,
    "uploaded": "2026-09"
+  },
+  {
+   "type": "youtube",
+   "id": "XHejZ8pBKyI",
+   "title": "Sound the Drum | Panthers Wild Card Trailer ft. Stephen Curry",
+   "source": "Panthers",
+   "seconds": 99,
+   "uploaded": "2026-02"
   },
   {
    "type": "youtube",
@@ -154,10 +178,10 @@
   },
   {
    "type": "youtube",
-   "id": "P2RfuapthN8",
-   "title": "J.J. Watt's EPIC playoff message to H-Town 🔥 | Texans Hype",
-   "source": "Texans",
-   "seconds": 138,
+   "id": "BSkiDbY6XYc",
+   "title": "Playoff trailer | Packers 2025 postseason",
+   "source": "Packers",
+   "seconds": 58,
    "uploaded": "2026-02"
   },
   {
@@ -194,22 +218,6 @@
   },
   {
    "type": "youtube",
-   "id": "M8I3QnmQook",
-   "title": "Welcome back | Packers 2025 season trailer",
-   "source": "Packers",
-   "seconds": 93,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
-   "id": "EpPnNNxEDD0",
-   "title": "IF THEY AIN'T WITH HOUSTON... 👀 | Lecrae's EPIC playoff hype",
-   "source": "Texans",
-   "seconds": 132,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
    "id": "T7LUwLZHfbo",
    "title": "\"MNF Loading…\" #KCvsJAX Hype Video | Jacksonville Jaguars",
    "source": "Jaguars",
@@ -230,14 +238,6 @@
    "title": "'Protect Our House' | Commanders vs. Bucs Wild Card Round Hype Video | Tampa Bay Buccaneers",
    "source": "Buccaneers",
    "seconds": 60,
-   "uploaded": "2026-01"
-  },
-  {
-   "type": "youtube",
-   "id": "uGQcYEDQoe8",
-   "title": "It's About Legacy | 2025 Tampa Bay Buccaneers Season Trailer",
-   "source": "Buccaneers",
-   "seconds": 119,
    "uploaded": "2026-01"
   },
   {
@@ -270,6 +270,14 @@
    "title": "Detroit Lions Week 18 Hype Video | Ford Field scoreboard version",
    "source": "Lions",
    "seconds": 83,
+   "uploaded": "2025-01"
+  },
+  {
+   "type": "youtube",
+   "id": "nDHVm6qxSsI",
+   "title": "H-Town READY for playoffs 🔥 | Texans Hype",
+   "source": "Texans",
+   "seconds": 120,
    "uploaded": "2025-01"
   },
   {
@@ -378,6 +386,14 @@
   },
   {
    "type": "youtube",
+   "id": "75Wsv7IUAV0",
+   "title": "Browns vs. Bears Game Day Hype Video | Cleveland Browns",
+   "source": "Browns",
+   "seconds": 45,
+   "uploaded": "2022-01"
+  },
+  {
+   "type": "youtube",
    "id": "kYhr3oZB1rc",
    "title": "Pepsi Hype Video: #DALvsLAC | Dallas Cowboys 2021",
    "source": "Cowboys",
@@ -394,14 +410,6 @@
   },
   {
    "type": "youtube",
-   "id": "5FLvLJ5iC80",
-   "title": "BACK IN BLACK || Carolina Panthers NFL Hype Video",
-   "source": "Panthers",
-   "seconds": 71,
-   "uploaded": "2021-01"
-  },
-  {
-   "type": "youtube",
    "id": "IBucQrKBy6w",
    "title": "Detroit Lions Season Opener Hype Video",
    "source": "Lions",
@@ -409,5 +417,5 @@
    "uploaded": "2020-01"
   }
  ],
- "updated": "2027-01-01T17:34:20Z"
+ "updated": "2027-01-02T16:23:21Z"
 }
